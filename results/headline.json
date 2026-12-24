@@ -1,0 +1,187 @@
+{
+ "docc_version": "0.9.0",
+ "backend_compiler": "clang version 21.1.8 (https://github.com/llvm/llvm-project 2078da43e25a4623cab2d0d60decddf709aaea28)",
+ "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+ "cores": 2,
+ "size": "M",
+ "n_variants": 10,
+ "n_adapted": 3,
+ "correct": {
+  "docc_none": 7,
+  "docc_seq": 7,
+  "docc_seq_nonorm": 7,
+  "docc_seq_strict": 7,
+  "docc_omp": 7
+ },
+ "incorrect": {
+  "docc_none": [
+   "hawkes_carried",
+   "hawkes_twopass",
+   "hawkes_multi"
+  ],
+  "docc_seq": [
+   "hawkes_carried",
+   "hawkes_twopass",
+   "hawkes_multi"
+  ],
+  "docc_seq_nonorm": [
+   "hawkes_carried",
+   "hawkes_twopass",
+   "hawkes_multi"
+  ],
+  "docc_seq_strict": [
+   "hawkes_carried",
+   "hawkes_twopass",
+   "hawkes_multi"
+  ],
+  "docc_omp": [
+   "hawkes_carried",
+   "hawkes_twopass",
+   "hawkes_multi"
+  ]
+ },
+ "not_compiled": {
+  "docc_none": [],
+  "docc_seq": [],
+  "docc_seq_nonorm": [],
+  "docc_seq_strict": [],
+  "docc_omp": []
+ },
+ "adapted_correct": {
+  "docc_none": 3,
+  "docc_seq": 3,
+  "docc_seq_nonorm": 3,
+  "docc_seq_strict": 3,
+  "docc_omp": 3
+ },
+ "speedup_docc_seq_vs": {
+  "numba": {
+   "geomean": 1.1335056506456018,
+   "n_kernels": 10,
+   "geomean_off_powers_of_two": 1.2242723572711656,
+   "geomean_originals_only": 1.104009369821318,
+   "n_originals": 7,
+   "faster_on": 8,
+   "slower_on": 2,
+   "best": {
+    "variant": "fir_bank",
+    "speedup": 4.378750522993191
+   },
+   "worst": {
+    "variant": "matmul_loop",
+    "speedup": 0.09308816772633116
+   }
+  },
+  "numba_fast": {
+   "geomean": 1.0515220042289306,
+   "n_kernels": 10,
+   "geomean_off_powers_of_two": 1.1266276113429463,
+   "geomean_originals_only": 0.9975595268087503,
+   "n_originals": 7,
+   "faster_on": 6,
+   "slower_on": 3,
+   "best": {
+    "variant": "stencil_slices",
+    "speedup": 3.6205260672493744
+   },
+   "worst": {
+    "variant": "matmul_loop",
+    "speedup": 0.07626120197705626
+   }
+  },
+  "c_O3": {
+   "geomean": 0.8962904282116333,
+   "n_kernels": 9,
+   "geomean_off_powers_of_two": 0.9084681950299053,
+   "geomean_originals_only": 0.8688398974399745,
+   "n_originals": 6,
+   "faster_on": 3,
+   "slower_on": 3,
+   "best": {
+    "variant": "fir_bank",
+    "speedup": 3.2959699354603735
+   },
+   "worst": {
+    "variant": "matmul_loop",
+    "speedup": 0.08397690267876498
+   }
+  },
+  "c_O3_fast": {
+   "geomean": 0.8034346611894039,
+   "n_kernels": 8,
+   "geomean_off_powers_of_two": 0.7994061699335958,
+   "geomean_originals_only": 0.7320658563497291,
+   "n_originals": 5,
+   "faster_on": 2,
+   "slower_on": 3,
+   "best": {
+    "variant": "stencil_loop",
+    "speedup": 1.8335199970752356
+   },
+   "worst": {
+    "variant": "matmul_loop",
+    "speedup": 0.07677593227521942
+   }
+  },
+  "numpy": {
+   "geomean": 1.5728731631406647,
+   "n_kernels": 6,
+   "geomean_off_powers_of_two": 1.8431088136647171,
+   "geomean_originals_only": 1.5728731631406647,
+   "n_originals": 6,
+   "faster_on": 4,
+   "slower_on": 2,
+   "best": {
+    "variant": "ba_residual_jacobian",
+    "speedup": 17.687165918715337
+   },
+   "worst": {
+    "variant": "matmul_loop",
+    "speedup": 0.01653119251272376
+   }
+  }
+ },
+ "compile_s": {
+  "numba": {
+   "min": 0.32977980449984884,
+   "median": 0.36094391350050237,
+   "max": 3.6063007470008808
+  },
+  "numba_fast": {
+   "min": 0.3211853440010014,
+   "median": 0.3702770875014707,
+   "max": 3.7053936145006876
+  },
+  "docc_none": {
+   "min": 0.20238522150004787,
+   "median": 0.22904320300035286,
+   "max": 0.42659168199875785
+  },
+  "docc_seq": {
+   "min": 0.21231611800137876,
+   "median": 0.24323299199997817,
+   "max": 0.43558473149993704
+  },
+  "docc_seq_nonorm": {
+   "min": 0.20584705700077335,
+   "median": 0.2331889410004661,
+   "max": 0.42643363549963903
+  },
+  "docc_seq_strict": {
+   "min": 0.19737191799907663,
+   "median": 0.2408357930000711,
+   "max": 0.44517718150022073
+  },
+  "docc_omp": {
+   "min": 0.2087038984996682,
+   "median": 0.24599899249941837,
+   "max": 0.4626615030004355
+  }
+ },
+ "text": "On a 2-core x86 CPU, DOCC 0.9.0 (offline, no remote tuning) returned correct results on 7 of 10 kernel variants. The other 3 compiled cleanly and returned wrong numbers, all from one bug: a running value that starts from a literal such as `0.0` can be frozen at that literal inside a loop. Where the answer was right (counting 3 rewrites that avoid the bug), its single-thread speed was 1.05x that of Numba with fastmath, the like-for-like comparison, and 1.13x that of default Numba (geometric means over 10 variants, size M). Cold compiles took 0.21-0.44 s.",
+ "noise": {
+  "processes": 1195,
+  "slow_share": 0.06192468619246862,
+  "slow_share_worst_round": 0.16260162601626016
+ }
+}

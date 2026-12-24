@@ -1,0 +1,163 @@
+{
+ "config": {
+  "name": "default",
+  "kernels": [
+   "all"
+  ],
+  "impls": [
+   "all"
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "ladybug",
+   "real"
+  ],
+  "threads": [
+   1,
+   "nproc"
+  ],
+  "rounds": 3,
+  "warmup": 3,
+  "min_repeats": 20,
+  "max_repeats": 200,
+  "min_total_s": 0.5,
+  "slow_call_s": 1.0,
+  "slow_warmup": 1,
+  "slow_min_repeats": 5,
+  "timeout_s": 600,
+  "budget_min": 100,
+  "once": [
+   "python"
+  ],
+  "only_sizes": {
+   "docc_seq_strict": [
+    "S",
+    "M",
+    "ladybug"
+   ]
+  },
+  "wait_for_quiet": true,
+  "seed": 0,
+  "output_dir": "results"
+ },
+ "n_jobs_per_round": 462,
+ "reductions": [],
+ "reruns": 0,
+ "started": "2026-12-24T10:28:58+0530",
+ "projected_min_after_round_1": 63.4,
+ "finished": "2026-12-24T11:32:45+0530",
+ "rounds_run": 3,
+ "wall_min": 63.8,
+ "n_measurements": 1360,
+ "extra_rounds": [
+  {
+   "finished": "2026-12-24T12:16:52+0530",
+   "rounds_run": 6,
+   "wall_min": 27.6,
+   "n_measurements": 738,
+   "sizes": [
+    "M"
+   ],
+   "threads": [
+    1
+   ],
+   "impls": [
+    "all"
+   ],
+   "kernels": [
+    "all"
+   ]
+  },
+  {
+   "finished": "2026-12-24T12:42:34+0530",
+   "rounds_run": 4,
+   "wall_min": 25.6,
+   "n_measurements": 328,
+   "sizes": [
+    "M",
+    "L"
+   ],
+   "threads": [
+    1,
+    "nproc"
+   ],
+   "impls": [
+    "numba_par",
+    "docc_omp",
+    "c_O3_omp"
+   ],
+   "kernels": [
+    "all"
+   ]
+  },
+  {
+   "finished": "2026-12-24T13:16:39+0530",
+   "rounds_run": 9,
+   "wall_min": 15.1,
+   "n_measurements": 342,
+   "sizes": [
+    "Mminus"
+   ],
+   "threads": [
+    1
+   ],
+   "impls": [
+    "all"
+   ],
+   "kernels": [
+    "stencil_loop",
+    "stencil_slices",
+    "matmul_loop",
+    "matmul_at"
+   ]
+  },
+  {
+   "finished": "2026-12-24T13:38:50+0530",
+   "rounds_run": 4,
+   "wall_min": 8.4,
+   "n_measurements": 492,
+   "sizes": [
+    "S"
+   ],
+   "threads": [
+    1
+   ],
+   "impls": [
+    "all"
+   ],
+   "kernels": [
+    "all"
+   ]
+  },
+  {
+   "finished": "2026-12-24T13:54:40+0530",
+   "rounds_run": 4,
+   "wall_min": 15.8,
+   "n_measurements": 128,
+   "sizes": [
+    "L"
+   ],
+   "threads": [
+    1
+   ],
+   "impls": [
+    "numpy",
+    "numba",
+    "numba_fast",
+    "c_O3_fast",
+    "docc_none",
+    "docc_seq"
+   ],
+   "kernels": [
+    "hawkes_indexed",
+    "hawkes_multi",
+    "hawkes_multi_adapt1",
+    "ba_residual_jacobian",
+    "stencil_loop",
+    "matmul_loop"
+   ]
+  }
+ ]
+}

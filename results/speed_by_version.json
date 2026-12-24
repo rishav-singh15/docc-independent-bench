@@ -1,0 +1,150 @@
+{
+ "docc-compiler 0.9.0": {
+  "M": {
+   "hawkes_indexed": {
+    "status": "ok",
+    "median_s": 0.0017440155
+   },
+   "hawkes_carried": {
+    "status": "incorrect",
+    "median_s": 0.0018717690000000001
+   },
+   "hawkes_twopass": {
+    "status": "incorrect",
+    "median_s": 0.001743984
+   },
+   "hawkes_multi": {
+    "status": "incorrect",
+    "median_s": 0.005420042
+   },
+   "ba_residual_jacobian": {
+    "status": "ok",
+    "median_s": 0.0051794200000000006
+   },
+   "stencil_loop": {
+    "status": "ok",
+    "median_s": 0.038457317500000004
+   },
+   "stencil_slices": {
+    "status": "ok",
+    "median_s": 0.0430114305
+   },
+   "matmul_loop": {
+    "status": "ok",
+    "median_s": 0.3970643475
+   },
+   "matmul_at": {
+    "status": "ok",
+    "median_s": 0.006281614500000001
+   },
+   "fir_bank": {
+    "status": "ok",
+    "median_s": 0.062474327
+   },
+   "hawkes_carried_adapt1": {
+    "status": "ok",
+    "median_s": 0.0018105305
+   },
+   "hawkes_twopass_adapt1": {
+    "status": "ok",
+    "median_s": 0.0017530125000000001
+   },
+   "hawkes_multi_adapt1": {
+    "status": "ok",
+    "median_s": 0.005794687000000001
+   }
+  },
+  "Mminus": {
+   "stencil_loop": {
+    "status": "ok",
+    "median_s": 0.036435102
+   },
+   "stencil_slices": {
+    "status": "ok",
+    "median_s": 0.037296373
+   },
+   "matmul_loop": {
+    "status": "ok",
+    "median_s": 0.169094696
+   },
+   "matmul_at": {
+    "status": "ok",
+    "median_s": 0.006131092
+   }
+  }
+ },
+ "main @ ab87b0c (2026-12-23)": {
+  "M": {
+   "hawkes_indexed": {
+    "status": "ok",
+    "median_s": 0.001585772
+   },
+   "hawkes_carried": {
+    "status": "incorrect",
+    "median_s": 0.0019377825
+   },
+   "hawkes_twopass": {
+    "status": "ok",
+    "median_s": 0.0017163095000000002
+   },
+   "hawkes_multi": {
+    "status": "ok",
+    "median_s": 0.0055146380000000005
+   },
+   "ba_residual_jacobian": {
+    "status": "ok",
+    "median_s": 0.0051771015000000005
+   },
+   "stencil_loop": {
+    "status": "ok",
+    "median_s": 0.181888424
+   },
+   "stencil_slices": {
+    "status": "ok",
+    "median_s": 0.18292389850000002
+   },
+   "matmul_loop": {
+    "status": "ok",
+    "median_s": 0.34209473
+   },
+   "matmul_at": {
+    "status": "ok",
+    "median_s": 0.006400652000000001
+   },
+   "fir_bank": {
+    "status": "ok",
+    "median_s": 0.3136180425
+   },
+   "hawkes_carried_adapt1": {
+    "status": "ok",
+    "median_s": 0.0018292695
+   },
+   "hawkes_twopass_adapt1": {
+    "status": "ok",
+    "median_s": 0.0018228550000000002
+   },
+   "hawkes_multi_adapt1": {
+    "status": "ok",
+    "median_s": 0.005966387
+   }
+  },
+  "Mminus": {
+   "stencil_loop": {
+    "status": "ok",
+    "median_s": 0.0456274195
+   },
+   "stencil_slices": {
+    "status": "ok",
+    "median_s": 0.0386286635
+   },
+   "matmul_loop": {
+    "status": "ok",
+    "median_s": 0.16618767350000002
+   },
+   "matmul_at": {
+    "status": "ok",
+    "median_s": 0.0062276925000000006
+   }
+  }
+ }
+}

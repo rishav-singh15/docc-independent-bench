@@ -1,0 +1,15 @@
+build/
+data/cache/
+data/raw/
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.so
+*.egg-info/
+.docc_env
+/tmp*
+results/quick/
+results/tiny/
+.streamlit/secrets.toml
+*.zip

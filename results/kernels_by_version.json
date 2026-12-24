@@ -1,0 +1,203 @@
+{
+ "docc-compiler 0.9.0": {
+  "hawkes_indexed": {
+   "docc_none": "ok",
+   "docc_seq": "ok",
+   "docc_omp": "ok"
+  },
+  "hawkes_carried": {
+   "docc_none": "incorrect",
+   "docc_seq": "incorrect",
+   "docc_omp": "incorrect"
+  },
+  "hawkes_twopass": {
+   "docc_none": "incorrect",
+   "docc_seq": "incorrect",
+   "docc_omp": "incorrect"
+  },
+  "hawkes_multi": {
+   "docc_none": "incorrect",
+   "docc_seq": "incorrect",
+   "docc_omp": "incorrect"
+  },
+  "ba_residual_jacobian": {
+   "docc_none": "ok",
+   "docc_seq": "ok",
+   "docc_omp": "ok"
+  },
+  "stencil_loop": {
+   "docc_none": "ok",
+   "docc_seq": "ok",
+   "docc_omp": "ok"
+  },
+  "stencil_slices": {
+   "docc_none": "ok",
+   "docc_seq": "ok",
+   "docc_omp": "ok"
+  },
+  "matmul_loop": {
+   "docc_none": "ok",
+   "docc_seq": "ok",
+   "docc_omp": "ok"
+  },
+  "matmul_at": {
+   "docc_none": "ok",
+   "docc_seq": "ok",
+   "docc_omp": "ok"
+  },
+  "fir_bank": {
+   "docc_none": "ok",
+   "docc_seq": "ok",
+   "docc_omp": "ok"
+  },
+  "hawkes_carried_adapt1": {
+   "docc_none": "ok",
+   "docc_seq": "ok",
+   "docc_omp": "ok"
+  },
+  "hawkes_twopass_adapt1": {
+   "docc_none": "ok",
+   "docc_seq": "ok",
+   "docc_omp": "ok"
+  },
+  "hawkes_multi_adapt1": {
+   "docc_none": "ok",
+   "docc_seq": "ok",
+   "docc_omp": "ok"
+  }
+ },
+ "main @ ab87b0c (2026-12-23)": {
+  "hawkes_indexed": {
+   "docc_none": "ok",
+   "docc_seq": "ok",
+   "docc_omp": "ok"
+  },
+  "hawkes_carried": {
+   "docc_none": "incorrect",
+   "docc_seq": "incorrect",
+   "docc_omp": "incorrect"
+  },
+  "hawkes_twopass": {
+   "docc_none": "ok",
+   "docc_seq": "ok",
+   "docc_omp": "ok"
+  },
+  "hawkes_multi": {
+   "docc_none": "ok",
+   "docc_seq": "ok",
+   "docc_omp": "ok"
+  },
+  "ba_residual_jacobian": {
+   "docc_none": "ok",
+   "docc_seq": "ok",
+   "docc_omp": "ok"
+  },
+  "stencil_loop": {
+   "docc_none": "ok",
+   "docc_seq": "ok",
+   "docc_omp": "ok"
+  },
+  "stencil_slices": {
+   "docc_none": "ok",
+   "docc_seq": "ok",
+   "docc_omp": "ok"
+  },
+  "matmul_loop": {
+   "docc_none": "ok",
+   "docc_seq": "ok",
+   "docc_omp": "ok"
+  },
+  "matmul_at": {
+   "docc_none": "ok",
+   "docc_seq": "ok",
+   "docc_omp": "ok"
+  },
+  "fir_bank": {
+   "docc_none": "ok",
+   "docc_seq": "ok",
+   "docc_omp": "ok"
+  },
+  "hawkes_carried_adapt1": {
+   "docc_none": "ok",
+   "docc_seq": "ok",
+   "docc_omp": "ok"
+  },
+  "hawkes_twopass_adapt1": {
+   "docc_none": "ok",
+   "docc_seq": "ok",
+   "docc_omp": "ok"
+  },
+  "hawkes_multi_adapt1": {
+   "docc_none": "ok",
+   "docc_seq": "ok",
+   "docc_omp": "ok"
+  }
+ },
+ "main @ ab87b0c + suggested fix": {
+  "hawkes_indexed": {
+   "docc_none": "ok",
+   "docc_seq": "ok",
+   "docc_omp": "ok"
+  },
+  "hawkes_carried": {
+   "docc_none": "ok",
+   "docc_seq": "ok",
+   "docc_omp": "ok"
+  },
+  "hawkes_twopass": {
+   "docc_none": "ok",
+   "docc_seq": "ok",
+   "docc_omp": "ok"
+  },
+  "hawkes_multi": {
+   "docc_none": "ok",
+   "docc_seq": "ok",
+   "docc_omp": "ok"
+  },
+  "ba_residual_jacobian": {
+   "docc_none": "ok",
+   "docc_seq": "ok",
+   "docc_omp": "ok"
+  },
+  "stencil_loop": {
+   "docc_none": "ok",
+   "docc_seq": "ok",
+   "docc_omp": "ok"
+  },
+  "stencil_slices": {
+   "docc_none": "ok",
+   "docc_seq": "ok",
+   "docc_omp": "ok"
+  },
+  "matmul_loop": {
+   "docc_none": "ok",
+   "docc_seq": "ok",
+   "docc_omp": "ok"
+  },
+  "matmul_at": {
+   "docc_none": "ok",
+   "docc_seq": "ok",
+   "docc_omp": "ok"
+  },
+  "fir_bank": {
+   "docc_none": "ok",
+   "docc_seq": "ok",
+   "docc_omp": "ok"
+  },
+  "hawkes_carried_adapt1": {
+   "docc_none": "ok",
+   "docc_seq": "ok",
+   "docc_omp": "ok"
+  },
+  "hawkes_twopass_adapt1": {
+   "docc_none": "ok",
+   "docc_seq": "ok",
+   "docc_omp": "ok"
+  },
+  "hawkes_multi_adapt1": {
+   "docc_none": "ok",
+   "docc_seq": "ok",
+   "docc_omp": "ok"
+  }
+ }
+}

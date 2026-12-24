@@ -1,0 +1,311 @@
+{
+ "docc-compiler 0.9.0": {
+  "docc_version": "0.9.0",
+  "backend_compiler": "clang++-21",
+  "run": "2026-12-24T14:51:30+0530",
+  "results": {
+   "issue_01_loop_carried_scalar": {
+    "status": "present",
+    "exit_code": 1,
+    "output": [
+     "total_variation         none       EXPECTED 4.0  ACTUAL 7.0  FAIL",
+     "total_variation         sequential EXPECTED 4.0  ACTUAL 7.0  FAIL",
+     "total_variation         openmp     EXPECTED 4.0  ACTUAL 7.0  FAIL",
+     "sum_and_sum_of_squares  none       EXPECTED [ 7. 21.]  ACTUAL [ 7. 16.]  FAIL",
+     "sum_and_sum_of_squares  sequential EXPECTED [ 7. 21.]  ACTUAL [ 7. 16.]  FAIL",
+     "sum_and_sum_of_squares  openmp     EXPECTED [ 7. 21.]  ACTUAL [ 7. 16.]  FAIL",
+     "running_maximum         none       EXPECTED 4.0  ACTUAL 4.0  PASS",
+     "running_maximum         sequential EXPECTED 4.0  ACTUAL 4.0  PASS",
+     "running_maximum         openmp     EXPECTED 4.0  ACTUAL 4.0  PASS",
+     "FAIL"
+    ]
+   },
+   "issue_02_shared_library": {
+    "status": "present",
+    "exit_code": 1,
+    "output": [
+     "a closure factory",
+     "  shift by  1.0   EXPECTED [1. 1. 1.]  ACTUAL [1. 1. 1.]  PASS",
+     "  shift by 10.0   EXPECTED [10. 10. 10.]  ACTUAL [1. 1. 1.]  FAIL",
+     "two functions that share a name",
+     "  sum             EXPECTED 7.0  ACTUAL 7.0  PASS",
+     "  product         EXPECTED 12.0  ACTUAL 7.0  FAIL",
+     "FAIL"
+    ]
+   },
+   "issue_03_negative_index": {
+    "status": "present",
+    "exit_code": 1,
+    "output": [
+     "periodic_difference  none       EXPECTED [1000.   -7.    1.    2.    4. 1000.]  ACTUAL [1000. -999.    1.    2.    4. 1000.]  FAIL",
+     "periodic_difference  sequential EXPECTED [1000.   -7.    1.    2.    4. 1000.]  ACTUAL [1000. -999.    1.    2.    4. 1000.]  FAIL",
+     "periodic_difference  openmp     EXPECTED [1000.   -7.    1.    2.    4. 1000.]  ACTUAL [1000. -999.    1.    2.    4. 1000.]  FAIL",
+     "reverse              none       EXPECTED [1000.    8.    4.    2.    1. 1000.]  ACTUAL [1000. 1000. 1000. 1000. 1000. 1000.]  FAIL",
+     "reverse              sequential EXPECTED [1000.    8.    4.    2.    1. 1000.]  ACTUAL [1000. 1000. 1000. 1000. 1000. 1000.]  FAIL",
+     "reverse              openmp     EXPECTED [1000.    8.    4.    2.    1. 1000.]  ACTUAL [1000. 1000. 1000. 1000. 1000. 1000.]  FAIL",
+     "shift_left           none       EXPECTED [1000.    2.    4.    8.    1. 1000.]  ACTUAL [   1.    2.    4.    8. 1000. 1000.]  FAIL",
+     "shift_left           sequential EXPECTED [1000.    2.    4.    8.    1. 1000.]  ACTUAL [   1.    2.    4.    8. 1000. 1000.]  FAIL",
+     "shift_left           openmp     EXPECTED [1000.    2.    4.    8.    1. 1000.]  ACTUAL [   1.    2.    4.    8. 1000. 1000.]  FAIL",
+     "FAIL"
+    ]
+   },
+   "issue_04_integer_start": {
+    "status": "present",
+    "exit_code": 1,
+    "output": [
+     "none       EXPECTED 2.0  ACTUAL 0  FAIL",
+     "sequential EXPECTED 2.0  ACTUAL 0  FAIL",
+     "openmp     EXPECTED 2.0  ACTUAL 0  FAIL",
+     "FAIL"
+    ]
+   },
+   "issue_05_tuple_swap": {
+    "status": "present",
+    "exit_code": 1,
+    "output": [
+     "swap           none       EXPECTED [2. 1.]  ACTUAL [2. 2.]  FAIL",
+     "swap           sequential EXPECTED [2. 1.]  ACTUAL [2. 2.]  FAIL",
+     "swap           openmp     EXPECTED [2. 1.]  ACTUAL [2. 2.]  FAIL",
+     "swap_elements  none       EXPECTED [2. 1.]  ACTUAL [2. 2.]  FAIL",
+     "swap_elements  sequential EXPECTED [2. 1.]  ACTUAL [2. 2.]  FAIL",
+     "swap_elements  openmp     EXPECTED [2. 1.]  ACTUAL [2. 2.]  FAIL",
+     "FAIL"
+    ]
+   },
+   "issue_06_raise_and_assert": {
+    "status": "present",
+    "exit_code": 1,
+    "output": [
+     "checked_with_raise   EXPECTED ValueError (or a compile-time error)  ACTUAL returned 1.0  FAIL",
+     "checked_with_assert  EXPECTED AssertionError (or a compile-time error)  ACTUAL returned 1.0  FAIL",
+     "FAIL"
+    ]
+   },
+   "issue_07_compile_error_aborts": {
+    "status": "present",
+    "exit_code": 1,
+    "output": [
+     "default options, 2 cores   EXPECTED caught RuntimeError  ACTUAL killed by SIGABRT  FAIL",
+     "build_thread_count=1       ACTUAL caught RuntimeError   (workaround)",
+     "FAIL"
+    ]
+   },
+   "issue_08_matmul_loop_order": {
+    "status": "present",
+    "exit_code": 1,
+    "output": [
+     "N=500  none                            69.7 ms",
+     "N=500  sequential                     195.4 ms",
+     "N=500  sequential, normalize=False     24.8 ms",
+     "EXPECTED normalising does not slow it down  ACTUAL 7.9x the time  FAIL",
+     "FAIL"
+    ]
+   },
+   "issue_09_openmp_collapse": {
+    "status": "present",
+    "exit_code": 1,
+    "output": [
+     "N=2000  sequential    2.61 ms   remainders in the generated C++: 0",
+     "N=2000  openmp        7.99 ms   remainders in the generated C++: 5",
+     "EXPECTED openmp (2 threads) no slower than sequential  ACTUAL 3.1x the time  FAIL",
+     "EXPECTED no remainder in the loop body  ACTUAL 5  FAIL",
+     "FAIL"
+    ]
+   },
+   "issue_10_undocumented_link_libraries": {
+    "status": "present",
+    "exit_code": 1,
+    "output": [
+     "none       EXPECTED no BLAS dependency  ACTUAL needs libopenblas.so.0  FAIL",
+     "sequential EXPECTED no BLAS dependency  ACTUAL needs libopenblas.so.0  FAIL",
+     "openmp     EXPECTED no BLAS dependency  ACTUAL needs libopenblas.so.0, libomp.so.5  FAIL",
+     "FAIL"
+    ]
+   },
+   "main_vectorisation": {
+    "status": "measured",
+    "exit_code": 0,
+    "output": [
+     "row_dots",
+     "  as generated                          10.1 us",
+     "  a * b + c instead of fma(a, b, c)       not in the generated code",
+     "  without vectorize(disable)             9.2 us",
+     "smooth",
+     "  as generated                          14.4 us",
+     "  a * b + c instead of fma(a, b, c)       not in the generated code",
+     "  without vectorize(disable)            14.1 us",
+     "square",
+     "  as generated                        1847.4 us",
+     "  a * b + c instead of fma(a, b, c)       not in the generated code",
+     "  without vectorize(disable)          1809.4 us"
+    ]
+   }
+  }
+ },
+ "main @ ab87b0c (2026-12-23)": {
+  "docc_version": "0.9.dev0+gab87b0c",
+  "backend_compiler": "clang++-21",
+  "run": "2026-12-24T14:51:39+0530",
+  "results": {
+   "issue_01_loop_carried_scalar": {
+    "status": "present",
+    "exit_code": 1,
+    "output": [
+     "total_variation         none       EXPECTED 4.0  ACTUAL 7.0  FAIL",
+     "total_variation         sequential EXPECTED 4.0  ACTUAL 7.0  FAIL",
+     "total_variation         openmp     EXPECTED 4.0  ACTUAL 7.0  FAIL",
+     "sum_and_sum_of_squares  none       EXPECTED [ 7. 21.]  ACTUAL [ 7. 21.]  PASS",
+     "sum_and_sum_of_squares  sequential EXPECTED [ 7. 21.]  ACTUAL [ 7. 21.]  PASS",
+     "sum_and_sum_of_squares  openmp     EXPECTED [ 7. 21.]  ACTUAL [ 7. 21.]  PASS",
+     "running_maximum         none       EXPECTED 4.0  ACTUAL 2.0  FAIL",
+     "running_maximum         sequential EXPECTED 4.0  ACTUAL 2.0  FAIL",
+     "running_maximum         openmp     EXPECTED 4.0  ACTUAL 2.0  FAIL",
+     "FAIL"
+    ]
+   },
+   "issue_02_shared_library": {
+    "status": "present",
+    "exit_code": 1,
+    "output": [
+     "a closure factory",
+     "  shift by  1.0   EXPECTED [1. 1. 1.]  ACTUAL [1. 1. 1.]  PASS",
+     "  shift by 10.0   EXPECTED [10. 10. 10.]  ACTUAL [1. 1. 1.]  FAIL",
+     "two functions that share a name",
+     "  sum             EXPECTED 7.0  ACTUAL 7.0  PASS",
+     "  product         EXPECTED 12.0  ACTUAL 7.0  FAIL",
+     "FAIL"
+    ]
+   },
+   "issue_03_negative_index": {
+    "status": "present",
+    "exit_code": 1,
+    "output": [
+     "periodic_difference  none       EXPECTED [1000.   -7.    1.    2.    4. 1000.]  ACTUAL [1000. -999.    1.    2.    4. 1000.]  FAIL",
+     "periodic_difference  sequential EXPECTED [1000.   -7.    1.    2.    4. 1000.]  ACTUAL [1000. -999.    1.    2.    4. 1000.]  FAIL",
+     "periodic_difference  openmp     EXPECTED [1000.   -7.    1.    2.    4. 1000.]  ACTUAL [1000. -999.    1.    2.    4. 1000.]  FAIL",
+     "reverse              none       EXPECTED [1000.    8.    4.    2.    1. 1000.]  ACTUAL [1000. 1000. 1000. 1000. 1000. 1000.]  FAIL",
+     "reverse              sequential EXPECTED [1000.    8.    4.    2.    1. 1000.]  ACTUAL [1000. 1000. 1000. 1000. 1000. 1000.]  FAIL",
+     "reverse              openmp     EXPECTED [1000.    8.    4.    2.    1. 1000.]  ACTUAL [1000. 1000. 1000. 1000. 1000. 1000.]  FAIL",
+     "shift_left           none       EXPECTED [1000.    2.    4.    8.    1. 1000.]  ACTUAL [   1.    2.    4.    8. 1000. 1000.]  FAIL",
+     "shift_left           sequential EXPECTED [1000.    2.    4.    8.    1. 1000.]  ACTUAL [   1.    2.    4.    8. 1000. 1000.]  FAIL",
+     "shift_left           openmp     EXPECTED [1000.    2.    4.    8.    1. 1000.]  ACTUAL [   1.    2.    4.    8. 1000. 1000.]  FAIL",
+     "FAIL"
+    ]
+   },
+   "issue_04_integer_start": {
+    "status": "present",
+    "exit_code": 1,
+    "output": [
+     "none       EXPECTED 2.0  ACTUAL 0  FAIL",
+     "sequential EXPECTED 2.0  ACTUAL 0  FAIL",
+     "openmp     EXPECTED 2.0  ACTUAL 0  FAIL",
+     "FAIL"
+    ]
+   },
+   "issue_05_tuple_swap": {
+    "status": "present",
+    "exit_code": 1,
+    "output": [
+     "swap           none       EXPECTED [2. 1.]  ACTUAL [2. 2.]  FAIL",
+     "swap           sequential EXPECTED [2. 1.]  ACTUAL [2. 2.]  FAIL",
+     "swap           openmp     EXPECTED [2. 1.]  ACTUAL [2. 2.]  FAIL",
+     "swap_elements  none       EXPECTED [2. 1.]  ACTUAL [2. 2.]  FAIL",
+     "swap_elements  sequential EXPECTED [2. 1.]  ACTUAL [2. 2.]  FAIL",
+     "swap_elements  openmp     EXPECTED [2. 1.]  ACTUAL [2. 2.]  FAIL",
+     "FAIL"
+    ]
+   },
+   "issue_06_raise_and_assert": {
+    "status": "present",
+    "exit_code": 1,
+    "output": [
+     "checked_with_raise   EXPECTED ValueError (or a compile-time error)  ACTUAL returned 1.0  FAIL",
+     "checked_with_assert  EXPECTED AssertionError (or a compile-time error)  ACTUAL returned 1.0  FAIL",
+     "FAIL"
+    ]
+   },
+   "issue_07_compile_error_aborts": {
+    "status": "present",
+    "exit_code": 1,
+    "output": [
+     "default options, 2 cores   EXPECTED caught RuntimeError  ACTUAL killed by SIGABRT  FAIL",
+     "build_thread_count=1       ACTUAL caught RuntimeError   (workaround)",
+     "FAIL"
+    ]
+   },
+   "issue_08_matmul_loop_order": {
+    "status": "present",
+    "exit_code": 1,
+    "output": [
+     "N=500  none                            62.3 ms",
+     "N=500  sequential                     190.2 ms",
+     "N=500  sequential, normalize=False    102.7 ms",
+     "EXPECTED normalising does not slow it down  ACTUAL 1.9x the time  FAIL",
+     "FAIL"
+    ]
+   },
+   "issue_09_openmp_collapse": {
+    "status": "present",
+    "exit_code": 1,
+    "output": [
+     "N=2000  sequential    5.29 ms   remainders in the generated C++: 0",
+     "N=2000  openmp        5.89 ms   remainders in the generated C++: 5",
+     "EXPECTED openmp (2 threads) no slower than sequential  ACTUAL 1.1x the time  FAIL",
+     "EXPECTED no remainder in the loop body  ACTUAL 5  FAIL",
+     "FAIL"
+    ]
+   },
+   "issue_10_undocumented_link_libraries": {
+    "status": "present",
+    "exit_code": 1,
+    "output": [
+     "none       EXPECTED no BLAS dependency  ACTUAL needs neither  PASS",
+     "sequential EXPECTED no BLAS dependency  ACTUAL needs libopenblas.so.0  FAIL",
+     "openmp     EXPECTED no BLAS dependency  ACTUAL needs libopenblas.so.0, libomp.so.5  FAIL",
+     "FAIL"
+    ]
+   },
+   "main_vectorisation": {
+    "status": "measured",
+    "exit_code": 0,
+    "output": [
+     "row_dots",
+     "  as generated                          49.4 us",
+     "  a * b + c instead of fma(a, b, c)      8.8 us",
+     "  without vectorize(disable)            46.5 us",
+     "smooth",
+     "  as generated                          32.4 us",
+     "  a * b + c instead of fma(a, b, c)       not in the generated code",
+     "  without vectorize(disable)            14.6 us",
+     "square",
+     "  as generated                        4453.4 us",
+     "  a * b + c instead of fma(a, b, c)   4497.5 us",
+     "  without vectorize(disable)          1782.9 us"
+    ]
+   }
+  }
+ },
+ "main @ ab87b0c + suggested fix": {
+  "docc_version": "0.9.dev0+gab87b0c",
+  "backend_compiler": "clang++-21",
+  "run": "2026-12-24T13:26:43+0530",
+  "results": {
+   "issue_01_loop_carried_scalar": {
+    "status": "gone",
+    "exit_code": 0,
+    "output": [
+     "total_variation         none       EXPECTED 4.0  ACTUAL 4.0  PASS",
+     "total_variation         sequential EXPECTED 4.0  ACTUAL 4.0  PASS",
+     "total_variation         openmp     EXPECTED 4.0  ACTUAL 4.0  PASS",
+     "sum_and_sum_of_squares  none       EXPECTED [ 7. 21.]  ACTUAL [ 7. 21.]  PASS",
+     "sum_and_sum_of_squares  sequential EXPECTED [ 7. 21.]  ACTUAL [ 7. 21.]  PASS",
+     "sum_and_sum_of_squares  openmp     EXPECTED [ 7. 21.]  ACTUAL [ 7. 21.]  PASS",
+     "running_maximum         none       EXPECTED 4.0  ACTUAL 4.0  PASS",
+     "running_maximum         sequential EXPECTED 4.0  ACTUAL 4.0  PASS",
+     "running_maximum         openmp     EXPECTED 4.0  ACTUAL 4.0  PASS",
+     "PASS"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "docc_version": "0.9.0",
+ "backend_compiler": "clang version 21.1.8 (https://github.com/llvm/llvm-project 2078da43e25a4623cab2d0d60decddf709aaea28)",
+ "repro": {
+  "hawkes_carried": "repro/issue_01_loop_carried_scalar.py",
+  "hawkes_twopass": "repro/issue_01_loop_carried_scalar.py",
+  "hawkes_multi": "repro/issue_01_loop_carried_scalar.py"
+ },
+ "status": {
+  "hawkes_indexed": {
+   "docc_none": "ok",
+   "docc_seq": "ok",
+   "docc_seq_nonorm": "ok",
+   "docc_seq_strict": "ok",
+   "docc_omp": "ok"
+  },
+  "hawkes_carried": {
+   "docc_none": "incorrect",
+   "docc_seq": "incorrect",
+   "docc_seq_nonorm": "incorrect",
+   "docc_seq_strict": "incorrect",
+   "docc_omp": "incorrect"
+  },
+  "hawkes_twopass": {
+   "docc_none": "incorrect",
+   "docc_seq": "incorrect",
+   "docc_seq_nonorm": "incorrect",
+   "docc_seq_strict": "incorrect",
+   "docc_omp": "incorrect"
+  },
+  "hawkes_multi": {
+   "docc_none": "incorrect",
+   "docc_seq": "incorrect",
+   "docc_seq_nonorm": "incorrect",
+   "docc_seq_strict": "incorrect",
+   "docc_omp": "incorrect"
+  },
+  "ba_residual_jacobian": {
+   "docc_none": "ok",
+   "docc_seq": "ok",
+   "docc_seq_nonorm": "ok",
+   "docc_seq_strict": "ok",
+   "docc_omp": "ok"
+  },
+  "stencil_loop": {
+   "docc_none": "ok",
+   "docc_seq": "ok",
+   "docc_seq_nonorm": "ok",
+   "docc_seq_strict": "ok",
+   "docc_omp": "ok"
+  },
+  "stencil_slices": {
+   "docc_none": "ok",
+   "docc_seq": "ok",
+   "docc_seq_nonorm": "ok",
+   "docc_seq_strict": "ok",
+   "docc_omp": "ok"
+  },
+  "matmul_loop": {
+   "docc_none": "ok",
+   "docc_seq": "ok",
+   "docc_seq_nonorm": "ok",
+   "docc_seq_strict": "ok",
+   "docc_omp": "ok"
+  },
+  "matmul_at": {
+   "docc_none": "ok",
+   "docc_seq": "ok",
+   "docc_seq_nonorm": "ok",
+   "docc_seq_strict": "ok",
+   "docc_omp": "ok"
+  },
+  "fir_bank": {
+   "docc_none": "ok",
+   "docc_seq": "ok",
+   "docc_seq_nonorm": "ok",
+   "docc_seq_strict": "ok",
+   "docc_omp": "ok"
+  },
+  "hawkes_carried_adapt1": {
+   "docc_none": "ok",
+   "docc_seq": "ok",
+   "docc_seq_nonorm": "ok",
+   "docc_seq_strict": "ok",
+   "docc_omp": "ok"
+  },
+  "hawkes_twopass_adapt1": {
+   "docc_none": "ok",
+   "docc_seq": "ok",
+   "docc_seq_nonorm": "ok",
+   "docc_seq_strict": "ok",
+   "docc_omp": "ok"
+  },
+  "hawkes_multi_adapt1": {
+   "docc_none": "ok",
+   "docc_seq": "ok",
+   "docc_seq_nonorm": "ok",
+   "docc_seq_strict": "ok",
+   "docc_omp": "ok"
+  }
+ }
+}

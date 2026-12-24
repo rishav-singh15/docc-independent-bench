@@ -1,0 +1,14 @@
+# Smoke test: every kernel and implementation once, at sizes that finish in milliseconds.
+name: tiny
+kernels: [all]
+impls: [all]
+sizes: [tiny]
+threads: [1]
+rounds: 1
+warmup: 1
+min_repeats: 5
+max_repeats: 20
+min_total_s: 0.01
+timeout_s: 120
+wait_for_quiet: false
+output_dir: results/tiny

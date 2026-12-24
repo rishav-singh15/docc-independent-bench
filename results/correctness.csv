@@ -1,0 +1,626 @@
+variant,impl,size_label,threads,status,verified,tol_class,reference_impl,max_abs_err,max_rel_err,ulp_max,error_excerpt
+hawkes_indexed,python,S,1,ok,True,reduction,python,0.0,0.0,0.0,
+hawkes_indexed,numpy,S,1,n/a,False,,,,,,"each step needs the previous one, so there is no vectorised form (this is where compilers matter)"
+hawkes_indexed,numba,S,1,ok,True,reduction,python,0.0,0.0,0.0,
+hawkes_indexed,numba_fast,S,1,ok,True,fastmath,python,9.094947017729282e-13,1.2270710898251683e-15,8.0,
+hawkes_indexed,numba_par,S,1,n/a,False,,,,,,the recursion is serial: no outer loop can run in parallel
+hawkes_indexed,docc_none,S,1,ok,True,fastmath,python,9.094947017729282e-13,1.2270710898251683e-15,8.0,
+hawkes_indexed,docc_seq,S,1,ok,True,fastmath,python,9.094947017729282e-13,1.2270710898251683e-15,8.0,
+hawkes_indexed,docc_seq_nonorm,S,1,ok,True,fastmath,python,9.094947017729282e-13,1.2270710898251683e-15,8.0,
+hawkes_indexed,docc_seq_strict,S,1,ok,True,fastmath,python,9.094947017729282e-13,1.2270710898251683e-15,8.0,
+hawkes_indexed,docc_omp,S,1,ok,True,fastmath,python,9.094947017729282e-13,1.2270710898251683e-15,8.0,
+hawkes_indexed,c_O3,S,1,ok,True,reduction,python,0.0,0.0,0.0,
+hawkes_indexed,c_O3_fast,S,1,ok,True,fastmath,python,0.0,0.0,0.0,
+hawkes_indexed,c_O3_omp,S,1,n/a,False,,,,,,the recursion is serial: no outer loop can run in parallel
+hawkes_indexed,docc_omp,S,2,ok,True,fastmath,python,9.094947017729282e-13,1.2270710898251683e-15,8.0,
+hawkes_indexed,python,M,1,skipped_too_slow,False,,,,,,the interpreter is only timed at the tiny and S sizes
+hawkes_indexed,numpy,M,1,n/a,False,,,,,,"each step needs the previous one, so there is no vectorised form (this is where compilers matter)"
+hawkes_indexed,numba,M,1,ok,True,reduction,python,0.0,0.0,0.0,
+hawkes_indexed,numba_fast,M,1,ok,True,fastmath,python,2.1827872842550278e-11,3.793279124844743e-15,24.0,
+hawkes_indexed,numba_par,M,1,n/a,False,,,,,,the recursion is serial: no outer loop can run in parallel
+hawkes_indexed,docc_none,M,1,ok,True,fastmath,python,7.275957614183426e-12,1.2644263749482475e-15,8.0,
+hawkes_indexed,docc_seq,M,1,ok,True,fastmath,python,7.275957614183426e-12,1.2644263749482475e-15,8.0,
+hawkes_indexed,docc_seq_nonorm,M,1,ok,True,fastmath,python,7.275957614183426e-12,1.2644263749482475e-15,8.0,
+hawkes_indexed,docc_seq_strict,M,1,ok,True,fastmath,python,7.275957614183426e-12,1.2644263749482475e-15,8.0,
+hawkes_indexed,docc_omp,M,1,ok,True,fastmath,python,7.275957614183426e-12,1.2644263749482475e-15,8.0,
+hawkes_indexed,c_O3,M,1,ok,True,reduction,python,0.0,0.0,0.0,
+hawkes_indexed,c_O3_fast,M,1,ok,True,fastmath,python,1.8189894035458565e-12,3.161065937370619e-16,2.0,
+hawkes_indexed,c_O3_omp,M,1,n/a,False,,,,,,the recursion is serial: no outer loop can run in parallel
+hawkes_indexed,docc_omp,M,2,ok,True,fastmath,python,7.275957614183426e-12,1.2644263749482475e-15,8.0,
+hawkes_indexed,python,L,1,skipped_too_slow,False,,,,,,the interpreter is only timed at the tiny and S sizes
+hawkes_indexed,numpy,L,1,n/a,False,,,,,,"each step needs the previous one, so there is no vectorised form (this is where compilers matter)"
+hawkes_indexed,numba,L,1,ok,True,reduction,python,0.0,0.0,0.0,
+hawkes_indexed,numba_fast,L,1,ok,True,fastmath,python,0.0,0.0,0.0,
+hawkes_indexed,numba_par,L,1,n/a,False,,,,,,the recursion is serial: no outer loop can run in parallel
+hawkes_indexed,docc_none,L,1,ok,True,fastmath,python,0.0,0.0,0.0,
+hawkes_indexed,docc_seq,L,1,ok,True,fastmath,python,0.0,0.0,0.0,
+hawkes_indexed,docc_seq_nonorm,L,1,ok,True,fastmath,python,0.0,0.0,0.0,
+hawkes_indexed,docc_omp,L,1,ok,True,fastmath,python,0.0,0.0,0.0,
+hawkes_indexed,c_O3,L,1,ok,True,reduction,python,0.0,0.0,0.0,
+hawkes_indexed,c_O3_fast,L,1,ok,True,fastmath,python,2.9103830456733704e-11,4.2744086355995847e-16,2.0,
+hawkes_indexed,c_O3_omp,L,1,n/a,False,,,,,,the recursion is serial: no outer loop can run in parallel
+hawkes_indexed,docc_omp,L,2,ok,True,fastmath,python,0.0,0.0,0.0,
+hawkes_carried,python,S,1,ok,True,reduction,python,0.0,0.0,0.0,
+hawkes_carried,numpy,S,1,n/a,False,,,,,,"each step needs the previous one, so there is no vectorised form (this is where compilers matter)"
+hawkes_carried,numba,S,1,ok,True,reduction,python,0.0,0.0,0.0,
+hawkes_carried,numba_fast,S,1,ok,True,fastmath,python,9.094947017729282e-13,1.2270710898251683e-15,8.0,
+hawkes_carried,numba_par,S,1,n/a,False,,,,,,the recursion is serial: no outer loop can run in parallel
+hawkes_carried,docc_none,S,1,incorrect,False,fastmath,python,4715.794569906779,6.362450678389829,4.148056771052339e+16,"output 0: got -3974.6030372283321, expected 741.19153267844649 (1/1 entries off)"
+hawkes_carried,docc_seq,S,1,incorrect,False,fastmath,python,4715.794569906779,6.362450678389829,4.148056771052339e+16,"output 0: got -3974.6030372283321, expected 741.19153267844649 (1/1 entries off)"
+hawkes_carried,docc_seq_nonorm,S,1,incorrect,False,fastmath,python,4715.794569906779,6.362450678389829,4.148056771052339e+16,"output 0: got -3974.6030372283321, expected 741.19153267844649 (1/1 entries off)"
+hawkes_carried,docc_seq_strict,S,1,incorrect,False,fastmath,python,4715.794569906779,6.362450678389829,4.148056771052339e+16,"output 0: got -3974.6030372283321, expected 741.19153267844649 (1/1 entries off)"
+hawkes_carried,docc_omp,S,1,incorrect,False,fastmath,python,4715.794569906779,6.362450678389829,4.148056771052339e+16,"output 0: got -3974.6030372283321, expected 741.19153267844649 (1/1 entries off)"
+hawkes_carried,c_O3,S,1,ok,True,reduction,python,0.0,0.0,0.0,
+hawkes_carried,c_O3_fast,S,1,ok,True,fastmath,python,0.0,0.0,0.0,
+hawkes_carried,c_O3_omp,S,1,n/a,False,,,,,,the recursion is serial: no outer loop can run in parallel
+hawkes_carried,docc_omp,S,2,incorrect,False,fastmath,python,4715.794569906779,6.362450678389829,4.148056771052339e+16,"output 0: got -3974.6030372283321, expected 741.19153267844649 (1/1 entries off)"
+hawkes_carried,python,M,1,skipped_too_slow,False,,,,,,the interpreter is only timed at the tiny and S sizes
+hawkes_carried,numpy,M,1,n/a,False,,,,,,"each step needs the previous one, so there is no vectorised form (this is where compilers matter)"
+hawkes_carried,numba,M,1,ok,True,reduction,python,0.0,0.0,0.0,
+hawkes_carried,numba_fast,M,1,ok,True,fastmath,python,7.275957614183426e-12,1.2644263749482475e-15,8.0,
+hawkes_carried,numba_par,M,1,n/a,False,,,,,,the recursion is serial: no outer loop can run in parallel
+hawkes_carried,docc_none,M,1,incorrect,False,fastmath,python,46004.201867759024,7.994676341523217,5.058215488015542e+16,"output 0: got -40249.847357017956, expected 5754.3545107410682 (1/1 entries off)"
+hawkes_carried,docc_seq,M,1,incorrect,False,fastmath,python,46004.201867759024,7.994676341523217,5.058215488015542e+16,"output 0: got -40249.847357017956, expected 5754.3545107410682 (1/1 entries off)"
+hawkes_carried,docc_seq_nonorm,M,1,incorrect,False,fastmath,python,46004.201867759024,7.994676341523217,5.058215488015542e+16,"output 0: got -40249.847357017956, expected 5754.3545107410682 (1/1 entries off)"
+hawkes_carried,docc_seq_strict,M,1,incorrect,False,fastmath,python,46004.201867759024,7.994676341523217,5.058215488015542e+16,"output 0: got -40249.847357017956, expected 5754.3545107410682 (1/1 entries off)"
+hawkes_carried,docc_omp,M,1,incorrect,False,fastmath,python,46004.201867759024,7.994676341523217,5.058215488015542e+16,"output 0: got -40249.847357017956, expected 5754.3545107410682 (1/1 entries off)"
+hawkes_carried,c_O3,M,1,ok,True,reduction,python,0.0,0.0,0.0,
+hawkes_carried,c_O3_fast,M,1,ok,True,fastmath,python,0.0,0.0,0.0,
+hawkes_carried,c_O3_omp,M,1,n/a,False,,,,,,the recursion is serial: no outer loop can run in parallel
+hawkes_carried,docc_omp,M,2,incorrect,False,fastmath,python,46004.201867759024,7.994676341523217,5.058215488015542e+16,"output 0: got -40249.847357017956, expected 5754.3545107410682 (1/1 entries off)"
+hawkes_carried,python,L,1,skipped_too_slow,False,,,,,,the interpreter is only timed at the tiny and S sizes
+hawkes_carried,numpy,L,1,n/a,False,,,,,,"each step needs the previous one, so there is no vectorised form (this is where compilers matter)"
+hawkes_carried,numba,L,1,ok,True,reduction,python,0.0,0.0,0.0,
+hawkes_carried,numba_fast,L,1,ok,True,fastmath,python,0.0,0.0,0.0,
+hawkes_carried,numba_par,L,1,n/a,False,,,,,,the recursion is serial: no outer loop can run in parallel
+hawkes_carried,docc_none,L,1,incorrect,False,fastmath,python,468531.0377221272,6.881201141764265,3.219720774683966e+16,"output 0: got -400442.48340296064, expected 68088.554319166578 (1/1 entries off)"
+hawkes_carried,docc_seq,L,1,incorrect,False,fastmath,python,468531.0377221272,6.881201141764265,3.219720774683966e+16,"output 0: got -400442.48340296064, expected 68088.554319166578 (1/1 entries off)"
+hawkes_carried,docc_seq_nonorm,L,1,incorrect,False,fastmath,python,468531.0377221272,6.881201141764265,3.219720774683966e+16,"output 0: got -400442.48340296064, expected 68088.554319166578 (1/1 entries off)"
+hawkes_carried,docc_omp,L,1,incorrect,False,fastmath,python,468531.0377221272,6.881201141764265,3.219720774683966e+16,"output 0: got -400442.48340296064, expected 68088.554319166578 (1/1 entries off)"
+hawkes_carried,c_O3,L,1,ok,True,reduction,python,0.0,0.0,0.0,
+hawkes_carried,c_O3_fast,L,1,ok,True,fastmath,python,0.0,0.0,0.0,
+hawkes_carried,c_O3_omp,L,1,n/a,False,,,,,,the recursion is serial: no outer loop can run in parallel
+hawkes_carried,docc_omp,L,2,incorrect,False,fastmath,python,468531.0377221272,6.881201141764265,3.219720774683966e+16,"output 0: got -400442.48340296064, expected 68088.554319166578 (1/1 entries off)"
+hawkes_twopass,python,S,1,ok,True,reduction,python,0.0,0.0,0.0,
+hawkes_twopass,numpy,S,1,n/a,False,,,,,,"each step needs the previous one, so there is no vectorised form (this is where compilers matter)"
+hawkes_twopass,numba,S,1,ok,True,reduction,python,0.0,0.0,0.0,
+hawkes_twopass,numba_fast,S,1,ok,True,fastmath,python,5.184119800105691e-11,6.99430521200346e-14,456.0,
+hawkes_twopass,numba_par,S,1,n/a,False,,,,,,the recursion is serial: no outer loop can run in parallel
+hawkes_twopass,docc_none,S,1,incorrect,False,fastmath,python,5999.183109306805,8.093971456510756,5.276937268672168e+16,"output 0: got 6740.3746419852514, expected 741.19153267844649 (1/1 entries off)"
+hawkes_twopass,docc_seq,S,1,incorrect,False,fastmath,python,5999.183109306805,8.093971456510756,5.276937268672168e+16,"output 0: got 6740.3746419852514, expected 741.19153267844649 (1/1 entries off)"
+hawkes_twopass,docc_seq_nonorm,S,1,incorrect,False,fastmath,python,5999.183109306805,8.093971456510756,5.276937268672168e+16,"output 0: got 6740.3746419852514, expected 741.19153267844649 (1/1 entries off)"
+hawkes_twopass,docc_seq_strict,S,1,incorrect,False,fastmath,python,5999.183109306805,8.093971456510756,5.276937268672168e+16,"output 0: got 6740.3746419852514, expected 741.19153267844649 (1/1 entries off)"
+hawkes_twopass,docc_omp,S,1,incorrect,False,fastmath,python,5999.183109306805,8.093971456510756,5.276937268672168e+16,"output 0: got 6740.3746419852514, expected 741.19153267844649 (1/1 entries off)"
+hawkes_twopass,c_O3,S,1,ok,True,reduction,python,0.0,0.0,0.0,
+hawkes_twopass,c_O3_fast,S,1,ok,True,fastmath,python,4.547473508864641e-11,6.135355449125842e-14,400.0,
+hawkes_twopass,c_O3_omp,S,1,n/a,False,,,,,,the recursion is serial: no outer loop can run in parallel
+hawkes_twopass,docc_omp,S,2,incorrect,False,fastmath,python,5999.183109306805,8.093971456510756,5.276937268672168e+16,"output 0: got 6740.3746419852514, expected 741.19153267844649 (1/1 entries off)"
+hawkes_twopass,python,M,1,skipped_too_slow,False,,,,,,the interpreter is only timed at the tiny and S sizes
+hawkes_twopass,numpy,M,1,n/a,False,,,,,,"each step needs the previous one, so there is no vectorised form (this is where compilers matter)"
+hawkes_twopass,numba,M,1,ok,True,reduction,python,0.0,0.0,0.0,
+hawkes_twopass,numba_fast,M,1,ok,True,fastmath,python,2.6921043172478676e-10,4.678377587308516e-14,296.0,
+hawkes_twopass,numba_par,M,1,n/a,False,,,,,,the recursion is serial: no outer loop can run in parallel
+hawkes_twopass,docc_none,M,1,incorrect,False,fastmath,python,59999.13558786139,10.426736044132683,6.596974723536241e+16,"output 0: got 65753.490098602459, expected 5754.3545107410682 (1/1 entries off)"
+hawkes_twopass,docc_seq,M,1,incorrect,False,fastmath,python,59999.13558786139,10.426736044132683,6.596974723536241e+16,"output 0: got 65753.490098602459, expected 5754.3545107410682 (1/1 entries off)"
+hawkes_twopass,docc_seq_nonorm,M,1,incorrect,False,fastmath,python,59999.13558786139,10.426736044132683,6.596974723536241e+16,"output 0: got 65753.490098602459, expected 5754.3545107410682 (1/1 entries off)"
+hawkes_twopass,docc_seq_strict,M,1,incorrect,False,fastmath,python,59999.13558786139,10.426736044132683,6.596974723536241e+16,"output 0: got 65753.490098602459, expected 5754.3545107410682 (1/1 entries off)"
+hawkes_twopass,docc_omp,M,1,incorrect,False,fastmath,python,59999.13558786139,10.426736044132683,6.596974723536241e+16,"output 0: got 65753.490098602459, expected 5754.3545107410682 (1/1 entries off)"
+hawkes_twopass,c_O3,M,1,ok,True,reduction,python,0.0,0.0,0.0,
+hawkes_twopass,c_O3_fast,M,1,ok,True,fastmath,python,1.6007106751203537e-10,2.7817380248861448e-14,176.0,
+hawkes_twopass,c_O3_omp,M,1,n/a,False,,,,,,the recursion is serial: no outer loop can run in parallel
+hawkes_twopass,docc_omp,M,2,incorrect,False,fastmath,python,59999.13558786139,10.426736044132683,6.596974723536241e+16,"output 0: got 65753.490098602459, expected 5754.3545107410682 (1/1 entries off)"
+hawkes_twopass,python,L,1,skipped_too_slow,False,,,,,,the interpreter is only timed at the tiny and S sizes
+hawkes_twopass,numpy,L,1,n/a,False,,,,,,"each step needs the previous one, so there is no vectorised form (this is where compilers matter)"
+hawkes_twopass,numba,L,1,ok,True,reduction,python,0.0,0.0,0.0,
+hawkes_twopass,numba_fast,L,1,ok,True,fastmath,python,9.778887033462524e-09,1.4362013015614605e-13,672.0,
+hawkes_twopass,numba_par,L,1,n/a,False,,,,,,the recursion is serial: no outer loop can run in parallel
+hawkes_twopass,docc_none,L,1,incorrect,False,fastmath,python,599999.2126127583,8.812042179662809,4.123163193276076e+16,"output 0: got 668087.76693192485, expected 68088.554319166578 (1/1 entries off)"
+hawkes_twopass,docc_seq,L,1,incorrect,False,fastmath,python,599999.2126127583,8.812042179662809,4.123163193276076e+16,"output 0: got 668087.76693192485, expected 68088.554319166578 (1/1 entries off)"
+hawkes_twopass,docc_seq_nonorm,L,1,incorrect,False,fastmath,python,599999.2126127583,8.812042179662809,4.123163193276076e+16,"output 0: got 668087.76693192485, expected 68088.554319166578 (1/1 entries off)"
+hawkes_twopass,docc_omp,L,1,incorrect,False,fastmath,python,599999.2126127583,8.812042179662809,4.123163193276076e+16,"output 0: got 668087.76693192485, expected 68088.554319166578 (1/1 entries off)"
+hawkes_twopass,c_O3,L,1,ok,True,reduction,python,0.0,0.0,0.0,
+hawkes_twopass,c_O3_fast,L,1,ok,True,fastmath,python,2.4097971618175507e-08,3.539210350276456e-13,1656.0,
+hawkes_twopass,c_O3_omp,L,1,n/a,False,,,,,,the recursion is serial: no outer loop can run in parallel
+hawkes_twopass,docc_omp,L,2,incorrect,False,fastmath,python,599999.2126127583,8.812042179662809,4.123163193276076e+16,"output 0: got 668087.76693192485, expected 68088.554319166578 (1/1 entries off)"
+hawkes_multi,python,S,1,ok,True,reduction,python,0.0,0.0,0.0,
+hawkes_multi,numpy,S,1,n/a,False,,,,,,"each step needs the previous one, so there is no vectorised form (this is where compilers matter)"
+hawkes_multi,numba,S,1,ok,True,reduction,python,6.835421118012164e-12,6.255765150113987e-14,481.0,
+hawkes_multi,numba_fast,S,1,ok,True,fastmath,python,5.966285243630409e-10,4.976505870711784e-13,2624.0,
+hawkes_multi,numba_par,S,1,n/a,False,,,,,,the recursion is serial: no outer loop can run in parallel
+hawkes_multi,docc_none,S,1,incorrect,False,fastmath,python,8710.643627849488,7.265587778919889,3.830981581693373e+16,"output 0: got -9909.5340539100234, expected -1198.8904260605359 (1/1 entries off)"
+hawkes_multi,docc_seq,S,1,incorrect,False,fastmath,python,8710.643627849488,7.265587778919889,3.830981581693373e+16,"output 0: got -9909.5340539100234, expected -1198.8904260605359 (1/1 entries off)"
+hawkes_multi,docc_seq_nonorm,S,1,incorrect,False,fastmath,python,8710.643627849488,7.265587778919889,3.830981581693373e+16,"output 0: got -9909.5340539100234, expected -1198.8904260605359 (1/1 entries off)"
+hawkes_multi,docc_seq_strict,S,1,incorrect,False,fastmath,python,8710.643627849488,7.265587778919889,3.830981581693373e+16,"output 0: got -9909.5340539100234, expected -1198.8904260605359 (1/1 entries off)"
+hawkes_multi,docc_omp,S,1,incorrect,False,fastmath,python,8710.643627849488,7.265587778919889,3.830981581693373e+16,"output 0: got -9909.5340539100234, expected -1198.8904260605359 (1/1 entries off)"
+hawkes_multi,c_O3,S,1,ok,True,reduction,python,8.08597633294994e-12,7.400271040363532e-14,569.0,
+hawkes_multi,c_O3_fast,S,1,ok,True,fastmath,python,1.1968950275331736e-09,9.983356289415714e-13,5264.0,
+hawkes_multi,c_O3_omp,S,1,n/a,False,,,,,,the recursion is serial: no outer loop can run in parallel
+hawkes_multi,docc_omp,S,2,incorrect,False,fastmath,python,8710.643627849488,7.265587778919889,3.830981581693373e+16,"output 0: got -9909.5340539100234, expected -1198.8904260605359 (1/1 entries off)"
+hawkes_multi,python,M,1,skipped_too_slow,False,,,,,,the interpreter is only timed at the tiny and S sizes
+hawkes_multi,numpy,M,1,n/a,False,,,,,,"each step needs the previous one, so there is no vectorised form (this is where compilers matter)"
+hawkes_multi,numba,M,1,ok,True,reduction,python,7.999290119187208e-11,1.0442406533503327e-12,5629.0,
+hawkes_multi,numba_fast,M,1,ok,True,fastmath,python,8.32369551062584e-09,1.0156719802972234e-12,5475.0,
+hawkes_multi,numba_par,M,1,n/a,False,,,,,,the recursion is serial: no outer loop can run in parallel
+hawkes_multi,docc_none,M,1,incorrect,False,fastmath,python,86678.84323268176,6.460329345109368,4.765219800825332e+16,"output 0: got -100095.9367897308, expected -13417.09355704904 (1/1 entries off)"
+hawkes_multi,docc_seq,M,1,incorrect,False,fastmath,python,86678.84323268176,6.460329345109368,4.765219800825332e+16,"output 0: got -100095.9367897308, expected -13417.09355704904 (1/1 entries off)"
+hawkes_multi,docc_seq_nonorm,M,1,incorrect,False,fastmath,python,86678.84323268176,6.460329345109368,4.765219800825332e+16,"output 0: got -100095.9367897308, expected -13417.09355704904 (1/1 entries off)"
+hawkes_multi,docc_seq_strict,M,1,incorrect,False,fastmath,python,86678.84323268176,6.460329345109368,4.765219800825332e+16,"output 0: got -100095.9367897308, expected -13417.09355704904 (1/1 entries off)"
+hawkes_multi,docc_omp,M,1,incorrect,False,fastmath,python,86678.84323268176,6.460329345109368,4.765219800825332e+16,"output 0: got -100095.9367897308, expected -13417.09355704904 (1/1 entries off)"
+hawkes_multi,c_O3,M,1,ok,True,reduction,python,7.888445452408632e-11,1.0297708059597968e-12,5551.0,
+hawkes_multi,c_O3_fast,M,1,ok,True,fastmath,python,2.419837983325124e-07,1.8035485651464323e-11,133032.0,
+hawkes_multi,c_O3_omp,M,1,n/a,False,,,,,,the recursion is serial: no outer loop can run in parallel
+hawkes_multi,docc_omp,M,2,incorrect,False,fastmath,python,86678.84323268176,6.460329345109368,4.765219800825332e+16,"output 0: got -100095.9367897308, expected -13417.09355704904 (1/1 entries off)"
+hawkes_multi,python,L,1,skipped_too_slow,False,,,,,,the interpreter is only timed at the tiny and S sizes
+hawkes_multi,numpy,L,1,n/a,False,,,,,,"each step needs the previous one, so there is no vectorised form (this is where compilers matter)"
+hawkes_multi,numba,L,1,ok,True,reduction,python,7.853486749809235e-10,9.555747583289885e-13,6908.0,
+hawkes_multi,numba_fast,L,1,ok,True,fastmath,python,1.1682277545332909e-07,9.510099107573532e-13,8028.0,
+hawkes_multi,numba_par,L,1,n/a,False,,,,,,the recursion is serial: no outer loop can run in parallel
+hawkes_multi,docc_none,L,1,incorrect,False,fastmath,python,870385.5197269239,6.673804457783596,5.981243747422562e+16,"output 0: got -1000803.7130127342, expected -130418.19328581035 (1/1 entries off)"
+hawkes_multi,docc_seq,L,1,incorrect,False,fastmath,python,870385.5197269239,6.673804457783596,5.981243747422562e+16,"output 0: got -1000803.7130127342, expected -130418.19328581035 (1/1 entries off)"
+hawkes_multi,docc_seq_nonorm,L,1,incorrect,False,fastmath,python,870385.5197269239,6.673804457783596,5.981243747422562e+16,"output 0: got -1000803.7130127342, expected -130418.19328581035 (1/1 entries off)"
+hawkes_multi,docc_omp,L,1,incorrect,False,fastmath,python,870385.5197269239,6.673804457783596,5.981243747422562e+16,"output 0: got -1000803.7130127342, expected -130418.19328581035 (1/1 entries off)"
+hawkes_multi,c_O3,L,1,ok,True,reduction,python,7.781864042044617e-10,9.468600493285938e-13,6845.0,
+hawkes_multi,c_O3_fast,L,1,ok,True,fastmath,python,1.4782417565584183e-06,1.1334628392826023e-11,101584.0,
+hawkes_multi,c_O3_omp,L,1,n/a,False,,,,,,the recursion is serial: no outer loop can run in parallel
+hawkes_multi,docc_omp,L,2,incorrect,False,fastmath,python,870385.5197269239,6.673804457783596,5.981243747422562e+16,"output 0: got -1000803.7130127342, expected -130418.19328581035 (1/1 entries off)"
+ba_residual_jacobian,python,S,1,ok,True,jacobian,numpy,8.526512829121202e-14,4.6000204513563245e-12,891913.0,
+ba_residual_jacobian,numpy,S,1,ok,True,jacobian,numpy,0.0,0.0,0.0,
+ba_residual_jacobian,numba,S,1,ok,True,jacobian,numpy,8.526512829121202e-14,4.6000204513563245e-12,891913.0,
+ba_residual_jacobian,numba_fast,S,1,ok,True,fastmath,numpy,9.237055564881302e-14,4.7920326561035065e-12,441987.0,
+ba_residual_jacobian,numba_par,S,1,ok,True,jacobian,numpy,8.526512829121202e-14,4.6000204513563245e-12,891913.0,
+ba_residual_jacobian,docc_none,S,1,ok,True,fastmath,numpy,9.237055564881302e-14,4.703214814133494e-12,747457.0,
+ba_residual_jacobian,docc_seq,S,1,ok,True,fastmath,numpy,9.237055564881302e-14,4.703214814133494e-12,747457.0,
+ba_residual_jacobian,docc_seq_nonorm,S,1,ok,True,fastmath,numpy,9.237055564881302e-14,4.703214814133494e-12,747457.0,
+ba_residual_jacobian,docc_seq_strict,S,1,ok,True,fastmath,numpy,9.237055564881302e-14,4.703214814133494e-12,747457.0,
+ba_residual_jacobian,docc_omp,S,1,ok,True,fastmath,numpy,8.526512829121202e-14,4.787901845826337e-12,910481.0,
+ba_residual_jacobian,c_O3,S,1,ok,True,jacobian,numpy,8.526512829121202e-14,4.6000204513563245e-12,891913.0,
+ba_residual_jacobian,c_O3_fast,S,1,ok,True,fastmath,numpy,9.237055564881302e-14,4.7907532975399736e-12,441869.0,
+ba_residual_jacobian,c_O3_omp,S,1,ok,True,jacobian,numpy,8.526512829121202e-14,4.6000204513563245e-12,891913.0,
+ba_residual_jacobian,numba_par,S,2,ok,True,jacobian,numpy,8.526512829121202e-14,4.6000204513563245e-12,891913.0,
+ba_residual_jacobian,docc_omp,S,2,ok,True,fastmath,numpy,8.526512829121202e-14,4.787901845826337e-12,910481.0,
+ba_residual_jacobian,c_O3_omp,S,2,ok,True,jacobian,numpy,8.526512829121202e-14,4.6000204513563245e-12,891913.0,
+ba_residual_jacobian,python,ladybug,1,skipped_too_slow,False,,,,,,the interpreter is only timed at the tiny and S sizes
+ba_residual_jacobian,numpy,ladybug,1,ok,True,jacobian,numpy,0.0,0.0,0.0,
+ba_residual_jacobian,numba,ladybug,1,ok,True,jacobian,numpy,3.5652192309498787e-10,7.069900220812998e-11,25165824.0,
+ba_residual_jacobian,numba_fast,ladybug,1,ok,True,fastmath,numpy,1.6298145055770874e-08,7.525082987291931e-11,37887292.0,
+ba_residual_jacobian,numba_par,ladybug,1,ok,True,jacobian,numpy,3.5652192309498787e-10,7.069900220812998e-11,25165824.0,
+ba_residual_jacobian,docc_none,ladybug,1,ok,True,fastmath,numpy,1.6298145055770874e-08,7.525082987291931e-11,27769582.0,
+ba_residual_jacobian,docc_seq,ladybug,1,ok,True,fastmath,numpy,1.6298145055770874e-08,7.525082987291931e-11,27769582.0,
+ba_residual_jacobian,docc_seq_nonorm,ladybug,1,ok,True,fastmath,numpy,1.6298145055770874e-08,7.525082987291931e-11,27769582.0,
+ba_residual_jacobian,docc_seq_strict,ladybug,1,ok,True,fastmath,numpy,1.6298145055770874e-08,7.525082987291931e-11,27769582.0,
+ba_residual_jacobian,docc_omp,ladybug,1,ok,True,fastmath,numpy,1.6298145055770874e-08,7.525082987291931e-11,24934978.0,
+ba_residual_jacobian,c_O3,ladybug,1,ok,True,jacobian,numpy,3.5652192309498787e-10,7.069900220812998e-11,25165824.0,
+ba_residual_jacobian,c_O3_fast,ladybug,1,ok,True,fastmath,numpy,1.6298145055770874e-08,7.525082987291931e-11,24934978.0,
+ba_residual_jacobian,c_O3_omp,ladybug,1,ok,True,jacobian,numpy,3.5652192309498787e-10,7.069900220812998e-11,25165824.0,
+ba_residual_jacobian,numba_par,ladybug,2,ok,True,jacobian,numpy,3.5652192309498787e-10,7.069900220812998e-11,25165824.0,
+ba_residual_jacobian,docc_omp,ladybug,2,ok,True,fastmath,numpy,1.6298145055770874e-08,7.525082987291931e-11,24934978.0,
+ba_residual_jacobian,c_O3_omp,ladybug,2,ok,True,jacobian,numpy,3.5652192309498787e-10,7.069900220812998e-11,25165824.0,
+ba_residual_jacobian,python,M,1,skipped_too_slow,False,,,,,,the interpreter is only timed at the tiny and S sizes
+ba_residual_jacobian,numpy,M,1,ok,True,jacobian,numpy,0.0,0.0,0.0,
+ba_residual_jacobian,numba,M,1,ok,True,jacobian,numpy,9.237055564881302e-14,4.6171779507359076e-12,3670016.0,
+ba_residual_jacobian,numba_fast,M,1,ok,True,fastmath,numpy,9.947598300641403e-14,4.849679685614561e-12,7294079.0,
+ba_residual_jacobian,numba_par,M,1,ok,True,jacobian,numpy,9.237055564881302e-14,4.6171779507359076e-12,3670016.0,
+ba_residual_jacobian,docc_none,M,1,ok,True,fastmath,numpy,9.237055564881302e-14,4.820015914175357e-12,6019055.0,
+ba_residual_jacobian,docc_seq,M,1,ok,True,fastmath,numpy,9.237055564881302e-14,4.820015914175357e-12,6019055.0,
+ba_residual_jacobian,docc_seq_nonorm,M,1,ok,True,fastmath,numpy,9.237055564881302e-14,4.820015914175357e-12,6019055.0,
+ba_residual_jacobian,docc_seq_strict,M,1,ok,True,fastmath,numpy,9.237055564881302e-14,4.820015914175357e-12,6019055.0,
+ba_residual_jacobian,docc_omp,M,1,ok,True,fastmath,numpy,9.947598300641403e-14,4.849679685614561e-12,6019055.0,
+ba_residual_jacobian,c_O3,M,1,ok,True,jacobian,numpy,9.237055564881302e-14,4.6171779507359076e-12,3670016.0,
+ba_residual_jacobian,c_O3_fast,M,1,ok,True,fastmath,numpy,9.237055564881302e-14,4.849679685614561e-12,6019055.0,
+ba_residual_jacobian,c_O3_omp,M,1,ok,True,jacobian,numpy,9.237055564881302e-14,4.6171779507359076e-12,3670016.0,
+ba_residual_jacobian,numba_par,M,2,ok,True,jacobian,numpy,9.237055564881302e-14,4.6171779507359076e-12,3670016.0,
+ba_residual_jacobian,docc_omp,M,2,ok,True,fastmath,numpy,9.947598300641403e-14,4.849679685614561e-12,6019055.0,
+ba_residual_jacobian,c_O3_omp,M,2,ok,True,jacobian,numpy,9.237055564881302e-14,4.6171779507359076e-12,3670016.0,
+ba_residual_jacobian,python,L,1,skipped_too_slow,False,,,,,,the interpreter is only timed at the tiny and S sizes
+ba_residual_jacobian,numpy,L,1,ok,True,jacobian,numpy,0.0,0.0,0.0,
+ba_residual_jacobian,numba,L,1,ok,True,jacobian,numpy,9.947598300641403e-14,5.751302212253507e-12,58720256.0,
+ba_residual_jacobian,numba_fast,L,1,ok,True,fastmath,numpy,1.2079226507921703e-13,4.970850120411541e-12,49435905.0,
+ba_residual_jacobian,numba_par,L,1,ok,True,jacobian,numpy,9.947598300641403e-14,5.751302212253507e-12,58720256.0,
+ba_residual_jacobian,docc_none,L,1,ok,True,fastmath,numpy,1.1368683772161603e-13,5.530818858456854e-12,49435905.0,
+ba_residual_jacobian,docc_seq,L,1,ok,True,fastmath,numpy,1.1368683772161603e-13,5.530818858456854e-12,49435905.0,
+ba_residual_jacobian,docc_seq_nonorm,L,1,ok,True,fastmath,numpy,1.1368683772161603e-13,5.530818858456854e-12,49435905.0,
+ba_residual_jacobian,docc_omp,L,1,ok,True,fastmath,numpy,1.1368683772161603e-13,5.335011946105972e-12,49435905.0,
+ba_residual_jacobian,c_O3,L,1,ok,True,jacobian,numpy,9.947598300641403e-14,5.751302212253507e-12,58720256.0,
+ba_residual_jacobian,c_O3_fast,L,1,ok,True,fastmath,numpy,1.1368683772161603e-13,5.0192976944890555e-12,49435905.0,
+ba_residual_jacobian,c_O3_omp,L,1,ok,True,jacobian,numpy,9.947598300641403e-14,5.751302212253507e-12,58720256.0,
+ba_residual_jacobian,numba_par,L,2,ok,True,jacobian,numpy,9.947598300641403e-14,5.751302212253507e-12,58720256.0,
+ba_residual_jacobian,docc_omp,L,2,ok,True,fastmath,numpy,1.1368683772161603e-13,5.335011946105972e-12,49435905.0,
+ba_residual_jacobian,c_O3_omp,L,2,ok,True,jacobian,numpy,9.947598300641403e-14,5.751302212253507e-12,58720256.0,
+stencil_loop,python,S,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,numpy,S,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,numba,S,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,numba_fast,S,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,numba_par,S,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,docc_none,S,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,docc_seq,S,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,docc_seq_nonorm,S,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,docc_seq_strict,S,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,docc_omp,S,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,c_O3,S,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,c_O3_fast,S,1,ok,True,strict,numpy,3.3306690738754696e-16,3.3306690738754696e-16,4.0,
+stencil_loop,c_O3_omp,S,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,numba_par,S,2,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,docc_omp,S,2,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,c_O3_omp,S,2,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,numpy,Mminus,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,numba,Mminus,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,numba_fast,Mminus,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,numba_par,Mminus,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,docc_none,Mminus,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,docc_seq,Mminus,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,docc_seq_nonorm,Mminus,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,docc_omp,Mminus,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,c_O3,Mminus,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,c_O3_fast,Mminus,1,ok,True,strict,numpy,4.440892098500626e-16,4.440892098500626e-16,5.0,
+stencil_loop,c_O3_omp,Mminus,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,python,M,1,skipped_too_slow,False,,,,,,the interpreter is only timed at the tiny and S sizes
+stencil_loop,numpy,M,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,numba,M,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,numba_fast,M,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,numba_par,M,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,docc_none,M,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,docc_seq,M,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,docc_seq_nonorm,M,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,docc_seq_strict,M,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,docc_omp,M,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,c_O3,M,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,c_O3_fast,M,1,ok,True,strict,numpy,3.3306690738754696e-16,3.3306690738754696e-16,5.0,
+stencil_loop,c_O3_omp,M,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,numba_par,M,2,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,docc_omp,M,2,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,c_O3_omp,M,2,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,python,L,1,skipped_too_slow,False,,,,,,the interpreter is only timed at the tiny and S sizes
+stencil_loop,numpy,L,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,numba,L,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,numba_fast,L,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,numba_par,L,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,docc_none,L,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,docc_seq,L,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,docc_seq_nonorm,L,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,docc_omp,L,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,c_O3,L,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,c_O3_fast,L,1,ok,True,strict,numpy,4.440892098500626e-16,4.440892098500626e-16,5.0,
+stencil_loop,c_O3_omp,L,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,numba_par,L,2,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,docc_omp,L,2,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_loop,c_O3_omp,L,2,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_slices,python,S,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_slices,numpy,S,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_slices,numba,S,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_slices,numba_fast,S,1,ok,True,strict,numpy,3.3306690738754696e-16,3.3306690738754696e-16,5.0,
+stencil_slices,numba_par,S,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_slices,docc_none,S,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_slices,docc_seq,S,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_slices,docc_seq_nonorm,S,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_slices,docc_seq_strict,S,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_slices,docc_omp,S,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_slices,c_O3,S,1,n/a,False,,,,,,C has no slice expressions; see stencil_loop
+stencil_slices,c_O3_fast,S,1,n/a,False,,,,,,C has no slice expressions; see stencil_loop
+stencil_slices,c_O3_omp,S,1,n/a,False,,,,,,C has no slice expressions; see stencil_loop
+stencil_slices,numba_par,S,2,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_slices,docc_omp,S,2,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_slices,numpy,Mminus,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_slices,numba,Mminus,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_slices,numba_fast,Mminus,1,ok,True,strict,numpy,4.440892098500626e-16,4.440892098500626e-16,6.0,
+stencil_slices,numba_par,Mminus,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_slices,docc_none,Mminus,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_slices,docc_seq,Mminus,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_slices,docc_seq_nonorm,Mminus,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_slices,docc_omp,Mminus,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_slices,python,M,1,skipped_too_slow,False,,,,,,the interpreter is only timed at the tiny and S sizes
+stencil_slices,numpy,M,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_slices,numba,M,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_slices,numba_fast,M,1,ok,True,strict,numpy,4.440892098500626e-16,4.440892098500626e-16,5.0,
+stencil_slices,numba_par,M,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_slices,docc_none,M,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_slices,docc_seq,M,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_slices,docc_seq_nonorm,M,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_slices,docc_seq_strict,M,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_slices,docc_omp,M,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_slices,c_O3,M,1,n/a,False,,,,,,C has no slice expressions; see stencil_loop
+stencil_slices,c_O3_fast,M,1,n/a,False,,,,,,C has no slice expressions; see stencil_loop
+stencil_slices,c_O3_omp,M,1,n/a,False,,,,,,C has no slice expressions; see stencil_loop
+stencil_slices,numba_par,M,2,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_slices,docc_omp,M,2,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_slices,python,L,1,skipped_too_slow,False,,,,,,the interpreter is only timed at the tiny and S sizes
+stencil_slices,numpy,L,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_slices,numba,L,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_slices,numba_fast,L,1,ok,True,strict,numpy,4.440892098500626e-16,4.440892098500626e-16,6.0,
+stencil_slices,numba_par,L,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_slices,docc_none,L,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_slices,docc_seq,L,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_slices,docc_seq_nonorm,L,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_slices,docc_omp,L,1,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_slices,c_O3,L,1,n/a,False,,,,,,C has no slice expressions; see stencil_loop
+stencil_slices,c_O3_fast,L,1,n/a,False,,,,,,C has no slice expressions; see stencil_loop
+stencil_slices,c_O3_omp,L,1,n/a,False,,,,,,C has no slice expressions; see stencil_loop
+stencil_slices,numba_par,L,2,ok,True,strict,numpy,0.0,0.0,0.0,
+stencil_slices,docc_omp,L,2,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_loop,python,S,1,ok,True,strict,numpy,1.4210854715202004e-14,4.507542258211681e-16,4.0,
+matmul_loop,numpy,S,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_loop,numba,S,1,ok,True,strict,numpy,1.4210854715202004e-14,4.507542258211681e-16,4.0,
+matmul_loop,numba_fast,S,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_loop,numba_par,S,1,ok,True,strict,numpy,1.4210854715202004e-14,4.507542258211681e-16,4.0,
+matmul_loop,docc_none,S,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_loop,docc_seq,S,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_loop,docc_seq_nonorm,S,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_loop,docc_seq_strict,S,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_loop,docc_omp,S,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_loop,c_O3,S,1,ok,True,strict,numpy,1.4210854715202004e-14,4.507542258211681e-16,4.0,
+matmul_loop,c_O3_fast,S,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_loop,c_O3_omp,S,1,ok,True,strict,numpy,1.4210854715202004e-14,4.507542258211681e-16,4.0,
+matmul_loop,numpy,S,2,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_loop,numba_par,S,2,ok,True,strict,numpy,1.4210854715202004e-14,4.507542258211681e-16,4.0,
+matmul_loop,docc_omp,S,2,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_loop,c_O3_omp,S,2,ok,True,strict,numpy,1.4210854715202004e-14,4.507542258211681e-16,4.0,
+matmul_loop,numpy,Mminus,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_loop,numba,Mminus,1,ok,True,strict,numpy,3.410605131648481e-13,2.8192589237289346e-15,24.0,
+matmul_loop,numba_fast,Mminus,1,ok,True,strict,numpy,3.410605131648481e-13,2.7017898019068954e-15,23.0,
+matmul_loop,numba_par,Mminus,1,ok,True,strict,numpy,3.410605131648481e-13,2.8192589237289346e-15,24.0,
+matmul_loop,docc_none,Mminus,1,ok,True,strict,numpy,3.410605131648481e-13,2.7017898019068954e-15,23.0,
+matmul_loop,docc_seq,Mminus,1,ok,True,strict,numpy,3.410605131648481e-13,2.7017898019068954e-15,23.0,
+matmul_loop,docc_seq_nonorm,Mminus,1,ok,True,strict,numpy,3.410605131648481e-13,2.7017898019068954e-15,23.0,
+matmul_loop,docc_omp,Mminus,1,ok,True,strict,numpy,3.410605131648481e-13,2.7017898019068954e-15,23.0,
+matmul_loop,c_O3,Mminus,1,ok,True,strict,numpy,3.410605131648481e-13,2.8192589237289346e-15,24.0,
+matmul_loop,c_O3_fast,Mminus,1,ok,True,strict,numpy,3.410605131648481e-13,2.7017898019068954e-15,23.0,
+matmul_loop,c_O3_omp,Mminus,1,ok,True,strict,numpy,3.410605131648481e-13,2.8192589237289346e-15,24.0,
+matmul_loop,python,M,1,skipped_too_slow,False,,,,,,the interpreter is only timed at the tiny and S sizes
+matmul_loop,numpy,M,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_loop,numba,M,1,ok,True,strict,numpy,3.979039320256561e-13,2.8261042613923966e-15,23.0,
+matmul_loop,numba_fast,M,1,ok,True,strict,numpy,3.979039320256561e-13,2.8261042613923966e-15,23.0,
+matmul_loop,numba_par,M,1,ok,True,strict,numpy,3.979039320256561e-13,2.8261042613923966e-15,23.0,
+matmul_loop,docc_none,M,1,ok,True,strict,numpy,3.979039320256561e-13,2.8261042613923966e-15,23.0,
+matmul_loop,docc_seq,M,1,ok,True,strict,numpy,3.979039320256561e-13,2.8261042613923966e-15,23.0,
+matmul_loop,docc_seq_nonorm,M,1,ok,True,strict,numpy,3.979039320256561e-13,2.8261042613923966e-15,23.0,
+matmul_loop,docc_seq_strict,M,1,ok,True,strict,numpy,3.979039320256561e-13,2.8261042613923966e-15,23.0,
+matmul_loop,docc_omp,M,1,ok,True,strict,numpy,3.979039320256561e-13,2.8261042613923966e-15,23.0,
+matmul_loop,c_O3,M,1,ok,True,strict,numpy,3.979039320256561e-13,2.8261042613923966e-15,23.0,
+matmul_loop,c_O3_fast,M,1,ok,True,strict,numpy,3.979039320256561e-13,2.8261042613923966e-15,23.0,
+matmul_loop,c_O3_omp,M,1,ok,True,strict,numpy,3.979039320256561e-13,2.8261042613923966e-15,23.0,
+matmul_loop,numpy,M,2,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_loop,numba_par,M,2,ok,True,strict,numpy,3.979039320256561e-13,2.8261042613923966e-15,23.0,
+matmul_loop,docc_omp,M,2,ok,True,strict,numpy,3.979039320256561e-13,2.8261042613923966e-15,23.0,
+matmul_loop,c_O3_omp,M,2,ok,True,strict,numpy,3.979039320256561e-13,2.8261042613923966e-15,23.0,
+matmul_loop,python,L,1,skipped_too_slow,False,,,,,,the interpreter is only timed at the tiny and S sizes
+matmul_loop,numpy,L,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_loop,numba,L,1,ok,True,strict,numpy,1.1084466677857563e-12,4.408469955564934e-15,39.0,
+matmul_loop,numba_fast,L,1,ok,True,strict,numpy,1.1084466677857563e-12,4.408469955564934e-15,39.0,
+matmul_loop,numba_par,L,1,ok,True,strict,numpy,1.1084466677857563e-12,4.408469955564934e-15,39.0,
+matmul_loop,docc_none,L,1,ok,True,strict,numpy,1.1084466677857563e-12,4.408469955564934e-15,39.0,
+matmul_loop,docc_seq,L,1,ok,True,strict,numpy,1.1084466677857563e-12,4.408469955564934e-15,39.0,
+matmul_loop,docc_seq_nonorm,L,1,ok,True,strict,numpy,1.1084466677857563e-12,4.408469955564934e-15,39.0,
+matmul_loop,docc_omp,L,1,ok,True,strict,numpy,1.1084466677857563e-12,4.408469955564934e-15,39.0,
+matmul_loop,c_O3,L,1,ok,True,strict,numpy,1.1084466677857563e-12,4.408469955564934e-15,39.0,
+matmul_loop,c_O3_fast,L,1,ok,True,strict,numpy,1.1084466677857563e-12,4.408469955564934e-15,39.0,
+matmul_loop,c_O3_omp,L,1,ok,True,strict,numpy,1.1084466677857563e-12,4.408469955564934e-15,39.0,
+matmul_loop,numpy,L,2,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_loop,numba_par,L,2,ok,True,strict,numpy,1.1084466677857563e-12,4.408469955564934e-15,39.0,
+matmul_loop,docc_omp,L,2,ok,True,strict,numpy,1.1084466677857563e-12,4.408469955564934e-15,39.0,
+matmul_loop,c_O3_omp,L,2,ok,True,strict,numpy,1.1084466677857563e-12,4.408469955564934e-15,39.0,
+matmul_at,python,S,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,numpy,S,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,numba,S,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,numba_fast,S,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,numba_par,S,1,n/a,False,,,,,,np.matmul already runs in threaded BLAS
+matmul_at,docc_none,S,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,docc_seq,S,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,docc_seq_nonorm,S,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,docc_seq_strict,S,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,docc_omp,S,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,c_O3,S,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,c_O3_fast,S,1,n/a,False,,,,,,a single BLAS call: compiler flags do not matter
+matmul_at,c_O3_omp,S,1,n/a,False,,,,,,a single BLAS call: compiler flags do not matter
+matmul_at,numpy,S,2,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,numba,S,2,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,numba_fast,S,2,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,docc_none,S,2,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,docc_seq,S,2,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,docc_seq_nonorm,S,2,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,docc_seq_strict,S,2,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,docc_omp,S,2,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,c_O3,S,2,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,numpy,Mminus,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,numba,Mminus,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,numba_fast,Mminus,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,docc_none,Mminus,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,docc_seq,Mminus,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,docc_seq_nonorm,Mminus,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,docc_omp,Mminus,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,c_O3,Mminus,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,python,M,1,skipped_too_slow,False,,,,,,the interpreter is only timed at the tiny and S sizes
+matmul_at,numpy,M,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,numba,M,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,numba_fast,M,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,numba_par,M,1,n/a,False,,,,,,np.matmul already runs in threaded BLAS
+matmul_at,docc_none,M,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,docc_seq,M,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,docc_seq_nonorm,M,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,docc_seq_strict,M,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,docc_omp,M,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,c_O3,M,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,c_O3_fast,M,1,n/a,False,,,,,,a single BLAS call: compiler flags do not matter
+matmul_at,c_O3_omp,M,1,n/a,False,,,,,,a single BLAS call: compiler flags do not matter
+matmul_at,numpy,M,2,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,numba,M,2,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,numba_fast,M,2,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,docc_none,M,2,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,docc_seq,M,2,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,docc_seq_nonorm,M,2,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,docc_seq_strict,M,2,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,docc_omp,M,2,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,c_O3,M,2,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,python,L,1,skipped_too_slow,False,,,,,,the interpreter is only timed at the tiny and S sizes
+matmul_at,numpy,L,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,numba,L,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,numba_fast,L,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,numba_par,L,1,n/a,False,,,,,,np.matmul already runs in threaded BLAS
+matmul_at,docc_none,L,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,docc_seq,L,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,docc_seq_nonorm,L,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,docc_omp,L,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,c_O3,L,1,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,c_O3_fast,L,1,n/a,False,,,,,,a single BLAS call: compiler flags do not matter
+matmul_at,c_O3_omp,L,1,n/a,False,,,,,,a single BLAS call: compiler flags do not matter
+matmul_at,numpy,L,2,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,numba,L,2,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,numba_fast,L,2,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,docc_none,L,2,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,docc_seq,L,2,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,docc_seq_nonorm,L,2,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,docc_omp,L,2,ok,True,strict,numpy,0.0,0.0,0.0,
+matmul_at,c_O3,L,2,ok,True,strict,numpy,0.0,0.0,0.0,
+fir_bank,python,S,1,ok,True,strict,scipy,1.5543122344752192e-15,1.2637768718681543e-15,498176.0,
+fir_bank,numpy,S,1,ok,True,strict,scipy,0.0,0.0,0.0,
+fir_bank,numba,S,1,ok,True,strict,scipy,1.5543122344752192e-15,1.2637768718681543e-15,498176.0,
+fir_bank,numba_fast,S,1,ok,True,strict,scipy,4.440892098500626e-16,4.440892098500626e-16,524288.0,
+fir_bank,numba_par,S,1,ok,True,strict,scipy,1.5543122344752192e-15,1.2637768718681543e-15,498176.0,
+fir_bank,docc_none,S,1,ok,True,strict,scipy,4.440892098500626e-16,4.440892098500626e-16,655360.0,
+fir_bank,docc_seq,S,1,ok,True,strict,scipy,4.440892098500626e-16,4.440892098500626e-16,655360.0,
+fir_bank,docc_seq_nonorm,S,1,ok,True,strict,scipy,4.440892098500626e-16,4.440892098500626e-16,655360.0,
+fir_bank,docc_seq_strict,S,1,ok,True,strict,scipy,4.440892098500626e-16,4.440892098500626e-16,655360.0,
+fir_bank,docc_omp,S,1,ok,True,strict,scipy,4.440892098500626e-16,4.440892098500626e-16,655360.0,
+fir_bank,c_O3,S,1,ok,True,strict,scipy,1.5543122344752192e-15,1.2637768718681543e-15,498176.0,
+fir_bank,c_O3_fast,S,1,ok,True,strict,scipy,6.661338147750939e-16,5.899996565039352e-16,262144.0,
+fir_bank,c_O3_omp,S,1,ok,True,strict,scipy,1.5543122344752192e-15,1.2637768718681543e-15,498176.0,
+fir_bank,numba_par,S,2,ok,True,strict,scipy,1.5543122344752192e-15,1.2637768718681543e-15,498176.0,
+fir_bank,docc_omp,S,2,ok,True,strict,scipy,4.440892098500626e-16,4.440892098500626e-16,655360.0,
+fir_bank,c_O3_omp,S,2,ok,True,strict,scipy,1.5543122344752192e-15,1.2637768718681543e-15,498176.0,
+fir_bank,python,M,1,skipped_too_slow,False,,,,,,the interpreter is only timed at the tiny and S sizes
+fir_bank,numpy,M,1,ok,True,strict,scipy,0.0,0.0,0.0,
+fir_bank,numba,M,1,ok,True,strict,scipy,1.7763568394002505e-15,1.3322676295501878e-15,6717440.0,
+fir_bank,numba_fast,M,1,ok,True,strict,scipy,6.661338147750939e-16,4.707244203363243e-16,7340032.0,
+fir_bank,numba_par,M,1,ok,True,strict,scipy,1.7763568394002505e-15,1.3322676295501878e-15,6717440.0,
+fir_bank,docc_none,M,1,ok,True,strict,scipy,6.661338147750939e-16,5.551115123125783e-16,4718592.0,
+fir_bank,docc_seq,M,1,ok,True,strict,scipy,6.661338147750939e-16,5.551115123125783e-16,4718592.0,
+fir_bank,docc_seq_nonorm,M,1,ok,True,strict,scipy,6.661338147750939e-16,5.551115123125783e-16,4718592.0,
+fir_bank,docc_seq_strict,M,1,ok,True,strict,scipy,6.661338147750939e-16,5.551115123125783e-16,4718592.0,
+fir_bank,docc_omp,M,1,ok,True,strict,scipy,6.661338147750939e-16,5.551115123125783e-16,4718592.0,
+fir_bank,c_O3,M,1,ok,True,strict,scipy,1.7763568394002505e-15,1.3322676295501878e-15,6717440.0,
+fir_bank,c_O3_fast,M,1,ok,True,strict,scipy,8.881784197001252e-16,6.58384170312654e-16,7864320.0,
+fir_bank,c_O3_omp,M,1,ok,True,strict,scipy,1.7763568394002505e-15,1.3322676295501878e-15,6717440.0,
+fir_bank,numba_par,M,2,ok,True,strict,scipy,1.7763568394002505e-15,1.3322676295501878e-15,6717440.0,
+fir_bank,docc_omp,M,2,ok,True,strict,scipy,6.661338147750939e-16,5.551115123125783e-16,4718592.0,
+fir_bank,c_O3_omp,M,2,ok,True,strict,scipy,1.7763568394002505e-15,1.3322676295501878e-15,6717440.0,
+hawkes_carried_adapt1,python,S,1,ok,True,reduction,python,0.0,0.0,0.0,
+hawkes_carried_adapt1,numpy,S,1,n/a,False,,,,,,"each step needs the previous one, so there is no vectorised form (this is where compilers matter)"
+hawkes_carried_adapt1,numba,S,1,ok,True,reduction,python,0.0,0.0,0.0,
+hawkes_carried_adapt1,numba_fast,S,1,ok,True,fastmath,python,9.094947017729282e-13,1.2270710898251683e-15,8.0,
+hawkes_carried_adapt1,numba_par,S,1,n/a,False,,,,,,the recursion is serial: no outer loop can run in parallel
+hawkes_carried_adapt1,docc_none,S,1,ok,True,fastmath,python,9.094947017729282e-13,1.2270710898251683e-15,8.0,
+hawkes_carried_adapt1,docc_seq,S,1,ok,True,fastmath,python,9.094947017729282e-13,1.2270710898251683e-15,8.0,
+hawkes_carried_adapt1,docc_seq_nonorm,S,1,ok,True,fastmath,python,9.094947017729282e-13,1.2270710898251683e-15,8.0,
+hawkes_carried_adapt1,docc_seq_strict,S,1,ok,True,fastmath,python,9.094947017729282e-13,1.2270710898251683e-15,8.0,
+hawkes_carried_adapt1,docc_omp,S,1,ok,True,fastmath,python,9.094947017729282e-13,1.2270710898251683e-15,8.0,
+hawkes_carried_adapt1,c_O3,S,1,n/a,False,,,,,,same C code as hawkes_carried
+hawkes_carried_adapt1,c_O3_fast,S,1,n/a,False,,,,,,same C code as hawkes_carried
+hawkes_carried_adapt1,c_O3_omp,S,1,n/a,False,,,,,,the recursion is serial: no outer loop can run in parallel
+hawkes_carried_adapt1,docc_omp,S,2,ok,True,fastmath,python,9.094947017729282e-13,1.2270710898251683e-15,8.0,
+hawkes_carried_adapt1,python,M,1,skipped_too_slow,False,,,,,,the interpreter is only timed at the tiny and S sizes
+hawkes_carried_adapt1,numpy,M,1,n/a,False,,,,,,"each step needs the previous one, so there is no vectorised form (this is where compilers matter)"
+hawkes_carried_adapt1,numba,M,1,ok,True,reduction,python,0.0,0.0,0.0,
+hawkes_carried_adapt1,numba_fast,M,1,ok,True,fastmath,python,2.1827872842550278e-11,3.793279124844743e-15,24.0,
+hawkes_carried_adapt1,numba_par,M,1,n/a,False,,,,,,the recursion is serial: no outer loop can run in parallel
+hawkes_carried_adapt1,docc_none,M,1,ok,True,fastmath,python,7.275957614183426e-12,1.2644263749482475e-15,8.0,
+hawkes_carried_adapt1,docc_seq,M,1,ok,True,fastmath,python,7.275957614183426e-12,1.2644263749482475e-15,8.0,
+hawkes_carried_adapt1,docc_seq_nonorm,M,1,ok,True,fastmath,python,7.275957614183426e-12,1.2644263749482475e-15,8.0,
+hawkes_carried_adapt1,docc_seq_strict,M,1,ok,True,fastmath,python,7.275957614183426e-12,1.2644263749482475e-15,8.0,
+hawkes_carried_adapt1,docc_omp,M,1,ok,True,fastmath,python,7.275957614183426e-12,1.2644263749482475e-15,8.0,
+hawkes_carried_adapt1,c_O3,M,1,n/a,False,,,,,,same C code as hawkes_carried
+hawkes_carried_adapt1,c_O3_fast,M,1,n/a,False,,,,,,same C code as hawkes_carried
+hawkes_carried_adapt1,c_O3_omp,M,1,n/a,False,,,,,,the recursion is serial: no outer loop can run in parallel
+hawkes_carried_adapt1,docc_omp,M,2,ok,True,fastmath,python,7.275957614183426e-12,1.2644263749482475e-15,8.0,
+hawkes_carried_adapt1,python,L,1,skipped_too_slow,False,,,,,,the interpreter is only timed at the tiny and S sizes
+hawkes_carried_adapt1,numpy,L,1,n/a,False,,,,,,"each step needs the previous one, so there is no vectorised form (this is where compilers matter)"
+hawkes_carried_adapt1,numba,L,1,ok,True,reduction,python,0.0,0.0,0.0,
+hawkes_carried_adapt1,numba_fast,L,1,ok,True,fastmath,python,0.0,0.0,0.0,
+hawkes_carried_adapt1,numba_par,L,1,n/a,False,,,,,,the recursion is serial: no outer loop can run in parallel
+hawkes_carried_adapt1,docc_none,L,1,ok,True,fastmath,python,0.0,0.0,0.0,
+hawkes_carried_adapt1,docc_seq,L,1,ok,True,fastmath,python,0.0,0.0,0.0,
+hawkes_carried_adapt1,docc_seq_nonorm,L,1,ok,True,fastmath,python,0.0,0.0,0.0,
+hawkes_carried_adapt1,docc_omp,L,1,ok,True,fastmath,python,0.0,0.0,0.0,
+hawkes_carried_adapt1,c_O3,L,1,n/a,False,,,,,,same C code as hawkes_carried
+hawkes_carried_adapt1,c_O3_fast,L,1,n/a,False,,,,,,same C code as hawkes_carried
+hawkes_carried_adapt1,c_O3_omp,L,1,n/a,False,,,,,,the recursion is serial: no outer loop can run in parallel
+hawkes_carried_adapt1,docc_omp,L,2,ok,True,fastmath,python,0.0,0.0,0.0,
+hawkes_twopass_adapt1,python,S,1,ok,True,reduction,python,0.0,0.0,0.0,
+hawkes_twopass_adapt1,numpy,S,1,n/a,False,,,,,,"each step needs the previous one, so there is no vectorised form (this is where compilers matter)"
+hawkes_twopass_adapt1,numba,S,1,ok,True,reduction,python,0.0,0.0,0.0,
+hawkes_twopass_adapt1,numba_fast,S,1,ok,True,fastmath,python,4.8203219193965197e-11,6.503476776073392e-14,424.0,
+hawkes_twopass_adapt1,numba_par,S,1,n/a,False,,,,,,the recursion is serial: no outer loop can run in parallel
+hawkes_twopass_adapt1,docc_none,S,1,ok,True,fastmath,python,9.094947017729282e-13,1.2270710898251683e-15,8.0,
+hawkes_twopass_adapt1,docc_seq,S,1,ok,True,fastmath,python,9.094947017729282e-13,1.2270710898251683e-15,8.0,
+hawkes_twopass_adapt1,docc_seq_nonorm,S,1,ok,True,fastmath,python,9.094947017729282e-13,1.2270710898251683e-15,8.0,
+hawkes_twopass_adapt1,docc_seq_strict,S,1,ok,True,fastmath,python,9.094947017729282e-13,1.2270710898251683e-15,8.0,
+hawkes_twopass_adapt1,docc_omp,S,1,ok,True,fastmath,python,9.094947017729282e-13,1.2270710898251683e-15,8.0,
+hawkes_twopass_adapt1,c_O3,S,1,n/a,False,,,,,,same C code as hawkes_twopass
+hawkes_twopass_adapt1,c_O3_fast,S,1,n/a,False,,,,,,same C code as hawkes_twopass
+hawkes_twopass_adapt1,c_O3_omp,S,1,n/a,False,,,,,,the recursion is serial: no outer loop can run in parallel
+hawkes_twopass_adapt1,docc_omp,S,2,ok,True,fastmath,python,9.094947017729282e-13,1.2270710898251683e-15,8.0,
+hawkes_twopass_adapt1,python,M,1,skipped_too_slow,False,,,,,,the interpreter is only timed at the tiny and S sizes
+hawkes_twopass_adapt1,numpy,M,1,n/a,False,,,,,,"each step needs the previous one, so there is no vectorised form (this is where compilers matter)"
+hawkes_twopass_adapt1,numba,M,1,ok,True,reduction,python,0.0,0.0,0.0,
+hawkes_twopass_adapt1,numba_fast,M,1,ok,True,fastmath,python,2.546585164964199e-10,4.425492312318867e-14,280.0,
+hawkes_twopass_adapt1,numba_par,M,1,n/a,False,,,,,,the recursion is serial: no outer loop can run in parallel
+hawkes_twopass_adapt1,docc_none,M,1,ok,True,fastmath,python,7.275957614183426e-12,1.2644263749482475e-15,8.0,
+hawkes_twopass_adapt1,docc_seq,M,1,ok,True,fastmath,python,7.275957614183426e-12,1.2644263749482475e-15,8.0,
+hawkes_twopass_adapt1,docc_seq_nonorm,M,1,ok,True,fastmath,python,7.275957614183426e-12,1.2644263749482475e-15,8.0,
+hawkes_twopass_adapt1,docc_seq_strict,M,1,ok,True,fastmath,python,7.275957614183426e-12,1.2644263749482475e-15,8.0,
+hawkes_twopass_adapt1,docc_omp,M,1,ok,True,fastmath,python,7.275957614183426e-12,1.2644263749482475e-15,8.0,
+hawkes_twopass_adapt1,c_O3,M,1,n/a,False,,,,,,same C code as hawkes_twopass
+hawkes_twopass_adapt1,c_O3_fast,M,1,n/a,False,,,,,,same C code as hawkes_twopass
+hawkes_twopass_adapt1,c_O3_omp,M,1,n/a,False,,,,,,the recursion is serial: no outer loop can run in parallel
+hawkes_twopass_adapt1,docc_omp,M,2,ok,True,fastmath,python,7.275957614183426e-12,1.2644263749482475e-15,8.0,
+hawkes_twopass_adapt1,python,L,1,skipped_too_slow,False,,,,,,the interpreter is only timed at the tiny and S sizes
+hawkes_twopass_adapt1,numpy,L,1,n/a,False,,,,,,"each step needs the previous one, so there is no vectorised form (this is where compilers matter)"
+hawkes_twopass_adapt1,numba,L,1,ok,True,reduction,python,0.0,0.0,0.0,
+hawkes_twopass_adapt1,numba_fast,L,1,ok,True,fastmath,python,1.0011717677116394e-08,1.470396570646257e-13,688.0,
+hawkes_twopass_adapt1,numba_par,L,1,n/a,False,,,,,,the recursion is serial: no outer loop can run in parallel
+hawkes_twopass_adapt1,docc_none,L,1,ok,True,fastmath,python,0.0,0.0,0.0,
+hawkes_twopass_adapt1,docc_seq,L,1,ok,True,fastmath,python,0.0,0.0,0.0,
+hawkes_twopass_adapt1,docc_seq_nonorm,L,1,ok,True,fastmath,python,0.0,0.0,0.0,
+hawkes_twopass_adapt1,docc_omp,L,1,ok,True,fastmath,python,0.0,0.0,0.0,
+hawkes_twopass_adapt1,c_O3,L,1,n/a,False,,,,,,same C code as hawkes_twopass
+hawkes_twopass_adapt1,c_O3_fast,L,1,n/a,False,,,,,,same C code as hawkes_twopass
+hawkes_twopass_adapt1,c_O3_omp,L,1,n/a,False,,,,,,the recursion is serial: no outer loop can run in parallel
+hawkes_twopass_adapt1,docc_omp,L,2,ok,True,fastmath,python,0.0,0.0,0.0,
+hawkes_multi_adapt1,python,S,1,ok,True,reduction,python,0.0,0.0,0.0,
+hawkes_multi_adapt1,numpy,S,1,n/a,False,,,,,,"each step needs the previous one, so there is no vectorised form (this is where compilers matter)"
+hawkes_multi_adapt1,numba,S,1,ok,True,reduction,python,6.835421118012164e-12,6.255765150113987e-14,481.0,
+hawkes_multi_adapt1,numba_fast,S,1,ok,True,fastmath,python,5.966285243630409e-10,4.976505870711784e-13,2624.0,
+hawkes_multi_adapt1,numba_par,S,1,n/a,False,,,,,,the recursion is serial: no outer loop can run in parallel
+hawkes_multi_adapt1,docc_none,S,1,ok,True,fastmath,python,6.707523425575346e-12,6.138713411338466e-14,472.0,
+hawkes_multi_adapt1,docc_seq,S,1,ok,True,fastmath,python,6.707523425575346e-12,6.138713411338466e-14,472.0,
+hawkes_multi_adapt1,docc_seq_nonorm,S,1,ok,True,fastmath,python,6.707523425575346e-12,6.138713411338466e-14,472.0,
+hawkes_multi_adapt1,docc_seq_strict,S,1,ok,True,fastmath,python,6.707523425575346e-12,6.138713411338466e-14,472.0,
+hawkes_multi_adapt1,docc_omp,S,1,ok,True,fastmath,python,6.707523425575346e-12,6.138713411338466e-14,472.0,
+hawkes_multi_adapt1,c_O3,S,1,n/a,False,,,,,,same C code as hawkes_multi
+hawkes_multi_adapt1,c_O3_fast,S,1,n/a,False,,,,,,same C code as hawkes_multi
+hawkes_multi_adapt1,c_O3_omp,S,1,n/a,False,,,,,,the recursion is serial: no outer loop can run in parallel
+hawkes_multi_adapt1,docc_omp,S,2,ok,True,fastmath,python,6.707523425575346e-12,6.138713411338466e-14,472.0,
+hawkes_multi_adapt1,python,M,1,skipped_too_slow,False,,,,,,the interpreter is only timed at the tiny and S sizes
+hawkes_multi_adapt1,numpy,M,1,n/a,False,,,,,,"each step needs the previous one, so there is no vectorised form (this is where compilers matter)"
+hawkes_multi_adapt1,numba,M,1,ok,True,reduction,python,7.999290119187208e-11,1.0442406533503327e-12,5629.0,
+hawkes_multi_adapt1,numba_fast,M,1,ok,True,fastmath,python,8.32369551062584e-09,1.0156719802972234e-12,5475.0,
+hawkes_multi_adapt1,numba_par,M,1,n/a,False,,,,,,the recursion is serial: no outer loop can run in parallel
+hawkes_multi_adapt1,docc_none,M,1,ok,True,fastmath,python,7.860023742978228e-11,1.0260605886801722e-12,5531.0,
+hawkes_multi_adapt1,docc_seq,M,1,ok,True,fastmath,python,7.860023742978228e-11,1.0260605886801722e-12,5531.0,
+hawkes_multi_adapt1,docc_seq_nonorm,M,1,ok,True,fastmath,python,7.860023742978228e-11,1.0260605886801722e-12,5531.0,
+hawkes_multi_adapt1,docc_seq_strict,M,1,ok,True,fastmath,python,7.860023742978228e-11,1.0260605886801722e-12,5531.0,
+hawkes_multi_adapt1,docc_omp,M,1,ok,True,fastmath,python,7.860023742978228e-11,1.0260605886801722e-12,5531.0,
+hawkes_multi_adapt1,c_O3,M,1,n/a,False,,,,,,same C code as hawkes_multi
+hawkes_multi_adapt1,c_O3_fast,M,1,n/a,False,,,,,,same C code as hawkes_multi
+hawkes_multi_adapt1,c_O3_omp,M,1,n/a,False,,,,,,the recursion is serial: no outer loop can run in parallel
+hawkes_multi_adapt1,docc_omp,M,2,ok,True,fastmath,python,7.860023742978228e-11,1.0260605886801722e-12,5531.0,
+hawkes_multi_adapt1,python,L,1,skipped_too_slow,False,,,,,,the interpreter is only timed at the tiny and S sizes
+hawkes_multi_adapt1,numpy,L,1,n/a,False,,,,,,"each step needs the previous one, so there is no vectorised form (this is where compilers matter)"
+hawkes_multi_adapt1,numba,L,1,ok,True,reduction,python,7.853486749809235e-10,9.555747583289885e-13,6908.0,
+hawkes_multi_adapt1,numba_fast,L,1,ok,True,fastmath,python,1.1682277545332909e-07,9.510099107573532e-13,8028.0,
+hawkes_multi_adapt1,numba_par,L,1,n/a,False,,,,,,the recursion is serial: no outer loop can run in parallel
+hawkes_multi_adapt1,docc_none,L,1,ok,True,fastmath,python,7.811422619852237e-10,9.504565959001853e-13,6871.0,
+hawkes_multi_adapt1,docc_seq,L,1,ok,True,fastmath,python,7.811422619852237e-10,9.504565959001853e-13,6871.0,
+hawkes_multi_adapt1,docc_seq_nonorm,L,1,ok,True,fastmath,python,7.811422619852237e-10,9.504565959001853e-13,6871.0,
+hawkes_multi_adapt1,docc_omp,L,1,ok,True,fastmath,python,7.811422619852237e-10,9.504565959001853e-13,6871.0,
+hawkes_multi_adapt1,c_O3,L,1,n/a,False,,,,,,same C code as hawkes_multi
+hawkes_multi_adapt1,c_O3_fast,L,1,n/a,False,,,,,,same C code as hawkes_multi
+hawkes_multi_adapt1,c_O3_omp,L,1,n/a,False,,,,,,the recursion is serial: no outer loop can run in parallel
+hawkes_multi_adapt1,docc_omp,L,2,ok,True,fastmath,python,7.811422619852237e-10,9.504565959001853e-13,6871.0,

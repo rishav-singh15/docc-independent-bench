@@ -1,0 +1,8 @@
+# What the Streamlit app needs. It only reads files in results/, so there is no compiler here.
+# The benchmark itself uses requirements-dev.txt.
+streamlit==1.69.0
+numpy==2.4.6
+pandas==3.1.2
+plotly==7.2.0
+pyarrow==26.0.1
+pyyaml==6.0.5

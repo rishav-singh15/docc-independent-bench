@@ -1,0 +1,141 @@
+diff --git a/sdfg/src/passes/dataflow/constant_propagation.cpp b/sdfg/src/passes/dataflow/constant_propagation.cpp
+index e56a889..3eb3262 100644
+--- a/sdfg/src/passes/dataflow/constant_propagation.cpp
++++ b/sdfg/src/passes/dataflow/constant_propagation.cpp
+@@ -67,6 +67,48 @@ void collect_address_taken(structured_control_flow::ControlFlowNode& node, Conta
+     }
+ }
+ 
++// Collects every container that a control-flow node writes, at any depth.
++void collect_written(structured_control_flow::ControlFlowNode& node, ContainerSet& written) {
++    if (auto* block = dynamic_cast<structured_control_flow::Block*>(&node)) {
++        for (auto& edge : block->dataflow().edges()) {
++            if (edge.type() != data_flow::MemletType::Computational || edge.dst_conn() != "void") {
++                continue;
++            }
++            if (auto* dst = dynamic_cast<const data_flow::AccessNode*>(&edge.dst())) {
++                written.insert(dst->data());
++            }
++        }
++    } else if (auto* assignment = dynamic_cast<structured_control_flow::AssignmentBlock*>(&node)) {
++        for (auto& entry : assignment->assignments()) {
++            written.insert(entry.first->get_name());
++        }
++    } else if (auto* seq = dynamic_cast<structured_control_flow::Sequence*>(&node)) {
++        for (size_t i = 0; i < seq->size(); i++) {
++            collect_written(seq->at(i), written);
++        }
++    } else if (auto* if_else = dynamic_cast<structured_control_flow::IfElse*>(&node)) {
++        for (size_t i = 0; i < if_else->size(); i++) {
++            collect_written(if_else->at(i).first, written);
++        }
++    } else if (auto* while_loop = dynamic_cast<structured_control_flow::While*>(&node)) {
++        collect_written(while_loop->root(), written);
++    } else if (auto* loop = dynamic_cast<structured_control_flow::StructuredLoop*>(&node)) {
++        collect_written(loop->root(), written);
++    }
++}
++
++// The entry constants that hold at the top of every iteration: those the body leaves alone. A scalar that the
++// body writes may carry a value over from the previous iteration, so its entry constant is only right once.
++Env loop_invariant_constants(const Env& env, structured_control_flow::Sequence& body) {
++    ContainerSet written;
++    collect_written(body, written);
++    Env invariant = env;
++    for (auto& name : written) {
++        invariant.erase(name);
++    }
++    return invariant;
++}
++
+ // Processes a single block: repoints reads of known constants and records/kills definitions.
+ // Returns the set of containers written in this block.
+ ContainerSet process_block(
+@@ -234,14 +276,14 @@ ContainerSet process(
+         }
+         return written;
+     } else if (auto* while_loop = dynamic_cast<structured_control_flow::While*>(&node)) {
+-        Env body_env = env; // entry constants still hold at the top of the body
++        Env body_env = loop_invariant_constants(env, while_loop->root());
+         auto written = process_sequence(builder, while_loop->root(), body_env, blacklist, applied);
+         for (auto& name : written) {
+             env.erase(name);
+         }
+         return written;
+     } else if (auto* loop = dynamic_cast<structured_control_flow::StructuredLoop*>(&node)) {
+-        Env body_env = env;
++        Env body_env = loop_invariant_constants(env, loop->root());
+         auto written = process_sequence(builder, loop->root(), body_env, blacklist, applied);
+         for (auto& name : written) {
+             env.erase(name);
+diff --git a/sdfg/tests/passes/dataflow/constant_propagation_test.cpp b/sdfg/tests/passes/dataflow/constant_propagation_test.cpp
+index b93fae3..a5aa738 100644
+--- a/sdfg/tests/passes/dataflow/constant_propagation_test.cpp
++++ b/sdfg/tests/passes/dataflow/constant_propagation_test.cpp
+@@ -206,6 +206,66 @@ TEST(ConstantPropagationTest, Map_PropagatesIntoBody) {
+     EXPECT_FALSE(reads_container(use, "c"));
+ }
+ 
++// `prev` starts as a constant and is overwritten at the end of the body: from the second iteration on it holds
++// the value of the previous iteration, so the read before the overwrite must stay a read.
++TEST(ConstantPropagationTest, For_LoopCarriedScalarIsNotPropagated) {
++    builder::StructuredSDFGBuilder builder("sdfg", FunctionType_CPU);
++    types::Scalar type(types::PrimitiveType::Double);
++    builder.add_container("prev", type);
++    builder.add_container("next", type, true); // argument feeding the non-constant overwrite
++    builder.add_container("out", type);
++
++    auto& root = builder.subject().root();
++    auto& def = builder.add_block(root);
++    build_constant_definition(builder, def, "prev", "0.0", type);
++
++    auto indvar = add_index(builder, "k");
++    auto& loop = builder.add_for(
++        root,
++        indvar,
++        symbolic::Lt(indvar, symbolic::integer(10)),
++        symbolic::zero(),
++        symbolic::add(indvar, symbolic::one())
++    );
++    auto& use = builder.add_block(loop.root());
++    build_scalar_use(builder, use, "prev", "out");
++    auto& overwrite = builder.add_block(loop.root());
++    build_scalar_use(builder, overwrite, "next", "prev");
++
++    analysis::AnalysisManager analysis_manager(builder.subject());
++    passes::ConstantPropagation pass;
++    EXPECT_FALSE(pass.run(builder, analysis_manager));
++
++    EXPECT_FALSE(reads_constant(use, "0.0"));
++    EXPECT_TRUE(reads_container(use, "prev"));
++}
++
++TEST(ConstantPropagationTest, While_LoopCarriedScalarIsNotPropagated) {
++    builder::StructuredSDFGBuilder builder("sdfg", FunctionType_CPU);
++    types::Scalar type(types::PrimitiveType::Double);
++    builder.add_container("prev", type);
++    builder.add_container("next", type, true); // argument feeding the non-constant overwrite
++    builder.add_container("out", type);
++
++    auto& root = builder.subject().root();
++    auto& def = builder.add_block(root);
++    build_constant_definition(builder, def, "prev", "0.0", type);
++
++    auto& loop = builder.add_while(root);
++    auto& use = builder.add_block(loop.root());
++    build_scalar_use(builder, use, "prev", "out");
++    auto& overwrite = builder.add_block(loop.root());
++    build_scalar_use(builder, overwrite, "next", "prev");
++    builder.add_break(loop.root());
++
++    analysis::AnalysisManager analysis_manager(builder.subject());
++    passes::ConstantPropagation pass;
++    EXPECT_FALSE(pass.run(builder, analysis_manager));
++
++    EXPECT_FALSE(reads_constant(use, "0.0"));
++    EXPECT_TRUE(reads_container(use, "prev"));
++}
++
+ TEST(ConstantPropagationTest, LoopBodyDefinitionKilledAfter) {
+     builder::StructuredSDFGBuilder builder("sdfg", FunctionType_CPU);
+     types::Scalar type(types::PrimitiveType::Float);

@@ -1,0 +1,353 @@
+{
+ "docc-compiler 0.9.0": {
+  "sum1": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "sumsq": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "sumsq_aug": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "two_plain": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "two_with_product_combined": {
+   "none": "wrong",
+   "sequential": "wrong",
+   "openmp": "wrong"
+  },
+  "two_with_product_swapped": {
+   "none": "wrong",
+   "sequential": "wrong",
+   "openmp": "wrong"
+  },
+  "prev_diff": {
+   "none": "wrong",
+   "sequential": "wrong",
+   "openmp": "wrong"
+  },
+  "prev_diff_abs": {
+   "none": "wrong",
+   "sequential": "wrong",
+   "openmp": "wrong"
+  },
+  "prev_nonconst_init": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "prev_branch": {
+   "none": "wrong",
+   "sequential": "wrong",
+   "openmp": "wrong"
+  },
+  "ema": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "ema_and_sum": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "horner": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "running_max": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "count_int_init": {
+   "none": "wrong",
+   "sequential": "wrong",
+   "openmp": "wrong"
+  },
+  "swap_fib": {
+   "none": "wrong",
+   "sequential": "wrong",
+   "openmp": "wrong"
+  },
+  "swap_tmp": {
+   "none": "wrong",
+   "sequential": "wrong",
+   "openmp": "wrong"
+  },
+  "variance_onepass": {
+   "none": "wrong",
+   "sequential": "wrong",
+   "openmp": "wrong"
+  },
+  "tuple_two_plain": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "tuple_const": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "dot": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "two_dots": {
+   "none": "wrong",
+   "sequential": "wrong",
+   "openmp": "wrong"
+  },
+  "while_sum": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  }
+ },
+ "main @ ab87b0c (2026-12-23)": {
+  "sum1": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "sumsq": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "sumsq_aug": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "two_plain": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "two_with_product_combined": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "two_with_product_swapped": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "prev_diff": {
+   "none": "wrong",
+   "sequential": "wrong",
+   "openmp": "wrong"
+  },
+  "prev_diff_abs": {
+   "none": "wrong",
+   "sequential": "wrong",
+   "openmp": "wrong"
+  },
+  "prev_nonconst_init": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "prev_branch": {
+   "none": "wrong",
+   "sequential": "wrong",
+   "openmp": "wrong"
+  },
+  "ema": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "ema_and_sum": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "horner": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "running_max": {
+   "none": "wrong",
+   "sequential": "wrong",
+   "openmp": "wrong"
+  },
+  "count_int_init": {
+   "none": "wrong",
+   "sequential": "wrong",
+   "openmp": "wrong"
+  },
+  "swap_fib": {
+   "none": "wrong",
+   "sequential": "wrong",
+   "openmp": "wrong"
+  },
+  "swap_tmp": {
+   "none": "wrong",
+   "sequential": "wrong",
+   "openmp": "wrong"
+  },
+  "variance_onepass": {
+   "none": "wrong",
+   "sequential": "wrong",
+   "openmp": "wrong"
+  },
+  "tuple_two_plain": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "tuple_const": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "dot": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "two_dots": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "while_sum": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  }
+ },
+ "main @ ab87b0c + suggested fix": {
+  "sum1": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "sumsq": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "sumsq_aug": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "two_plain": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "two_with_product_combined": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "two_with_product_swapped": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "prev_diff": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "prev_diff_abs": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "prev_nonconst_init": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "prev_branch": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "ema": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "ema_and_sum": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "horner": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "running_max": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "count_int_init": {
+   "none": "wrong",
+   "sequential": "wrong",
+   "openmp": "wrong"
+  },
+  "swap_fib": {
+   "none": "wrong",
+   "sequential": "wrong",
+   "openmp": "wrong"
+  },
+  "swap_tmp": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "variance_onepass": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "tuple_two_plain": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "tuple_const": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "dot": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "two_dots": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  },
+  "while_sum": {
+   "none": "ok",
+   "sequential": "ok",
+   "openmp": "ok"
+  }
+ }
+}

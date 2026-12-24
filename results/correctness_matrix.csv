@@ -1,0 +1,14 @@
+variant,python,numpy,numba,numba_fast,numba_par,docc_none,docc_seq,docc_seq_nonorm,docc_seq_strict,docc_omp,c_O3,c_O3_fast,c_O3_omp
+hawkes_indexed,ok,n/a,ok,ok,n/a,ok,ok,ok,ok,ok,ok,ok,n/a
+hawkes_carried,ok,n/a,ok,ok,n/a,incorrect,incorrect,incorrect,incorrect,incorrect,ok,ok,n/a
+hawkes_twopass,ok,n/a,ok,ok,n/a,incorrect,incorrect,incorrect,incorrect,incorrect,ok,ok,n/a
+hawkes_multi,ok,n/a,ok,ok,n/a,incorrect,incorrect,incorrect,incorrect,incorrect,ok,ok,n/a
+ba_residual_jacobian,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok
+stencil_loop,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok
+stencil_slices,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,n/a,n/a,n/a
+matmul_loop,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok
+matmul_at,ok,ok,ok,ok,n/a,ok,ok,ok,ok,ok,ok,n/a,n/a
+fir_bank,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok
+hawkes_carried_adapt1,ok,n/a,ok,ok,n/a,ok,ok,ok,ok,ok,n/a,n/a,n/a
+hawkes_twopass_adapt1,ok,n/a,ok,ok,n/a,ok,ok,ok,ok,ok,n/a,n/a,n/a
+hawkes_multi_adapt1,ok,n/a,ok,ok,n/a,ok,ok,ok,ok,ok,n/a,n/a,n/a

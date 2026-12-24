@@ -1,0 +1,7 @@
+# A first look at real sizes, single-threaded.
+name: quick
+kernels: [all]
+impls: [all]
+sizes: [S, M]
+threads: [1]
+rounds: 2

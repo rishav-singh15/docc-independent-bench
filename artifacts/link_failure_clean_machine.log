@@ -1,0 +1,33 @@
+# DOCC 0.9.0 with clang++-20 as its compiler, after removing the packages named in each heading. Long command lines are cut (...).
+=== target=none, no libopenblas-dev, no libomp
+/usr/bin/ld: cannot find -lopenblas: No such file or directory
+clang++-20: error: linker command failed with exit code 1 (use -v to see invocation)
+Uncaught exception: 'Link failed: clang++-20 -fPIC -fstack-protector-strong -D_FORTIFY_SOURCE=3 -O3 -fno-strict-aliasing -march=native -mtune=native -mprefer-vector-width=512 -ffp-contract=fast -fassociative-math -freciprocal-math -fno-signed-zeros  ...
+caught as a Python exception: RuntimeError Link failed: clang++-20 -fPIC -fstack-protector-strong -D_FORTIFY_SOURCE=3 -O3 -fno-strict-aliasing -march=native -mtune=native -mprefer-vector-width=512 -ffp-contract=fast -fassociative-math -freciprocal-math -fno-si
+interpreter still alive
+exit code: 0
+=== target=sequential, no libopenblas-dev, no libomp
+/usr/bin/ld: cannot find -lopenblas: No such file or directory
+clang++-20: error: linker command failed with exit code 1 (use -v to see invocation)
+Uncaught exception: 'Link failed: clang++-20 -fPIC -fstack-protector-strong -D_FORTIFY_SOURCE=3 -O3 -fno-strict-aliasing -march=native -mtune=native -mprefer-vector-width=512 -ffp-contract=fast -fassociative-math -freciprocal-math -fno-signed-zeros  ...
+caught as a Python exception: RuntimeError Link failed: clang++-20 -fPIC -fstack-protector-strong -D_FORTIFY_SOURCE=3 -O3 -fno-strict-aliasing -march=native -mtune=native -mprefer-vector-width=512 -ffp-contract=fast -fassociative-math -freciprocal-math -fno-si
+interpreter still alive
+exit code: 0
+=== target=openmp, no libopenblas-dev, no libomp
+/usr/bin/ld: cannot find -lopenblas: No such file or directory
+clang++-20: error: linker command failed with exit code 1 (use -v to see invocation)
+Uncaught exception: 'Link failed: clang++-20 -fPIC -fstack-protector-strong -D_FORTIFY_SOURCE=3 -O3 -fno-strict-aliasing -march=native -mtune=native -mprefer-vector-width=512 -ffp-contract=fast -fassociative-math -freciprocal-math -fno-signed-zeros -fopenmp  ...
+caught as a Python exception: RuntimeError Link failed: clang++-20 -fPIC -fstack-protector-strong -D_FORTIFY_SOURCE=3 -O3 -fno-strict-aliasing -march=native -mtune=native -mprefer-vector-width=512 -ffp-contract=fast -fassociative-math -freciprocal-math -fno-si
+interpreter still alive
+exit code: 0
+=== target=none, libopenblas-dev back, still no libomp
+ran: [2. 2. 2. 2. 2. 2. 2. 2.]
+interpreter still alive
+exit code: 0
+=== target=openmp, libopenblas-dev back, still no libomp
+/usr/bin/ld: cannot find -lomp: No such file or directory
+clang++-20: error: linker command failed with exit code 1 (use -v to see invocation)
+Uncaught exception: 'Link failed: clang++-20 -fPIC -fstack-protector-strong -D_FORTIFY_SOURCE=3 -O3 -fno-strict-aliasing -march=native -mtune=native -mprefer-vector-width=512 -ffp-contract=fast -fassociative-math -freciprocal-math -fno-signed-zeros -fopenmp  ...
+caught as a Python exception: RuntimeError Link failed: clang++-20 -fPIC -fstack-protector-strong -D_FORTIFY_SOURCE=3 -O3 -fno-strict-aliasing -march=native -mtune=native -mprefer-vector-width=512 -ffp-contract=fast -fassociative-math -freciprocal-math -fno-si
+interpreter still alive
+exit code: 0

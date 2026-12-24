@@ -1,0 +1,22 @@
+# The published run: three rounds of everything, then more where three turned out to be too few. About three hours on two cores.
+name: default
+kernels: [all]
+impls: [all]
+sizes: [S, M, L, ladybug, real]     # `real` only exists if you add data/raw/events.csv
+threads: [1, nproc]
+rounds: 3
+warmup: 3
+min_repeats: 20
+max_repeats: 200
+min_total_s: 0.5
+timeout_s: 600
+budget_min: 100
+only_sizes:
+  docc_seq_strict: [S, M, ladybug]      # answers a question about rounding, not about speed
+extra_rounds:
+  - {rounds: 6, sizes: [M], threads: [1]}                                                               # the headline table
+  - {rounds: 4, sizes: [M, L], threads: [1, nproc], impls: [numba_par, docc_omp, c_O3_omp]}             # thread scaling
+  - {rounds: 9, sizes: [Mminus], threads: [1], kernels: [stencil_loop, stencil_slices, matmul_loop, matmul_at]}      # off the powers of two
+  - {rounds: 4, sizes: [S], threads: [1]}                                                               # the curves against problem size
+  - {rounds: 4, sizes: [L], threads: [1], kernels: [hawkes_indexed, hawkes_multi, hawkes_multi_adapt1, ba_residual_jacobian, stencil_loop, matmul_loop],
+     impls: [numpy, numba, numba_fast, c_O3_fast, docc_none, docc_seq]}
